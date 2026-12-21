@@ -1,0 +1,32 @@
+# Modal: prints what it would start and asks for a typed "yes" on a terminal.
+name: modal
+# true: print the plan, then submit without the question and without a terminal.
+confirmed: false
+app: qec-blt-eval
+gpu: H100
+containers: 8
+# Per container, for run, orchestrate and datagen; Modal's ceiling is 86400.
+timeout_s: 86400
+# Retries of a failed or timed-out container; a rank resumes from its written parts.
+retries: 3
+# Seconds between checkpoints of the part a rank decodes: the most decoding a
+# preempted rank loses. inf: no checkpoint.
+checkpoint_s: 300
+# CPUs and memory (MiB) of each run (GPU) container.
+cpus: 8
+memory_mb: 32768
+# Datagen worker containers at once; each samples datagen_cpus shards, one per CPU.
+datagen_containers: 64
+# CPUs and memory (MiB) of one datagen worker container.
+datagen_cpus: 32
+datagen_memory_mb: 32768
+# The modal.Secret holding a Gurobi WLS license (GRB_WLSACCESSID, GRB_WLSSECRET,
+# GRB_LICENSEID) for the ip stage; null attaches none.
+gurobi_secret: gurobi-wls
+# true: the app keeps running when this client dies; results stay on the Volume.
+detach: false
+# The data Volume. Set it with the environment variable, not this key.
+data_volume: ${oc.env:DECODE_DATA_VOLUME,qec-blt-eval-data}
+# Where deploy/modal_app.py mounts the data and runs Volumes in a container.
+remote_data_root: /data
+remote_run_root: /runs

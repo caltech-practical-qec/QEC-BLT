@@ -1,0 +1,40 @@
+# BP comparison (deploy/bp_comparison.py): BP read every few iterations, or relay
+# BP at every leg's end, as each variant. The data and cascade groups are unused.
+name: bp_comparison
+# bp (plain BP) or relay (single-pass relay BP, every configuration of `relay`)
+decoder: bp
+# onebit4, knill4 (teleportation every 4 rounds) or memory (no teleportation)
+circuit: onebit4
+# the Pauli rate and the gate loss rate (idle at a tenth)
+dep: 0.00125
+loss: 0.00125
+# the total shots, half per basis; basis i samples with seed + i
+shots: 2000
+seed: 0
+# iterations, read every check_every; layers: a number, flooding, serial or colored
+iters: 150
+check_every: 5
+layers: 224
+# any of loss, ladder, lossless
+variants: [loss, ladder]
+# model correlated two-atom loss exactly on the ladder (ladder BP only)
+correlation_patches: true
+# relay configurations (deploy.build.RelaySettings); the legs must fill `iters`,
+# and an entry may name the `variants` it runs
+relay:
+  - name: tuned
+    gamma0: 0.1
+    gamma0_iters: 80
+    gamma_center: 0.25
+    gamma_width: 0.8
+    leg_max_iter: 20
+    quorum: 3
+# the seed of the later legs' gammas, and of the layer order on the colored cut
+relay_seed: 12345
+relay_layer_shuffle: 1000001
+# relay BP: also write each shot's converged legs (`_shots.npz` beside the JSON)
+per_shot: false
+# appended to the file name when set, so the runs of one setting stay apart
+tag: ""
+# where the JSON goes (a copy goes into the run directory)
+out_dir: scripts/bp-comparison/data

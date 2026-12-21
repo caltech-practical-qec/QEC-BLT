@@ -1,0 +1,21 @@
+{
+ "checkpoint": "checkpoints/epoch100-ema/gross144-final-v1-full-lossless-memZ-large.pt",
+ "code_path": "QEC-Atom/data/codes/gross_144_12_12.npz",
+ "model": {
+  "embed_dim": 1024,
+  "num_heads": 32,
+  "num_layers": 8,
+  "hidden_factor": 2.5,
+  "activation": "SwiGLU",
+  "gated_attn": true,
+  "head_dim": null
+ },
+ "lossless": true,
+ "readout_gauge_fixing": null,
+ "runtime": {
+  "device": "cuda",
+  "autocast_bf16": true,
+  "compile_mode": "reduce-overhead"
+ },
+ "accept_margin": null
+}

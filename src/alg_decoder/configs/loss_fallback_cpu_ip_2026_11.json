@@ -1,0 +1,53 @@
+{
+  "decoder": {
+    "stages": [
+      {
+        "kind": "cpu_sweep",
+        "name": "BP_P0",
+        "label": "BP_P0",
+        "note": "the CPU sweep of loss_reliable_first_2026_11, the boundary fallback before the IP",
+        "knobs": {
+          "variants": [
+            ["std", 1.0, 0.0, 0],
+            ["rnd", 1.0, 0.0, 1000000],
+            ["opt", 0.8, 0.0, 100000],
+            ["pes", 1.2, 0.0, 200000],
+            ["thm", 1.0, 0.2, 300000]
+          ],
+          "iters": 100,
+          "alpha_max": 0.99,
+          "tau": 5.0,
+          "consensus": 1,
+          "ladder_every": 1,
+          "loss_damping": 1.0
+        }
+      },
+      {
+        "kind": "ip",
+        "name": "ip",
+        "label": "ip",
+        "note": "the Gurobi IP, warm-started from BP_P0, one license session a call so a call can wait for one; needs GRB_LICENSE_FILE",
+        "knobs": {
+          "time_limit": 10.0,
+          "threads": 4,
+          "work_limit": null,
+          "sessions": 1
+        }
+      }
+    ],
+    "blend_alpha": 1.0,
+    "loss_model": {
+      "correlation_patches": false
+    }
+  },
+  "execution": {
+    "devices": "all",
+    "resident": "all",
+    "stages": {
+      "BP_P0": {
+        "threads": 8
+      },
+      "ip": {}
+    }
+  }
+}

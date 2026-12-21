@@ -1,0 +1,118 @@
+{
+ "run": {
+  "tag": "fig3",
+  "basis": "Z",
+  "cascade": "loss_relay_vote_8ms_2026_11",
+  "reference": "B"
+ },
+ "points": [
+  {
+   "per": 0.002,
+   "shots": 1833250,
+   "blocks": "0-7332",
+   "bp": {
+    "failures": 315,
+    "reference_failures": 284,
+    "only_arm": 110,
+    "only_reference": 79
+   },
+   "fallback": {
+    "failures": 234,
+    "reference_failures": 211,
+    "only_arm": 75,
+    "only_reference": 52
+   }
+  },
+  {
+   "per": 0.0025,
+   "shots": 275000,
+   "blocks": "0-1099",
+   "bp": {
+    "failures": 326,
+    "reference_failures": 288,
+    "only_arm": 131,
+    "only_reference": 93
+   },
+   "fallback": {
+    "failures": 259,
+    "reference_failures": 236,
+    "only_arm": 91,
+    "only_reference": 68
+   }
+  },
+  {
+   "per": 0.003,
+   "shots": 34750,
+   "blocks": "0-138",
+   "bp": {
+    "failures": 290,
+    "reference_failures": 278,
+    "only_arm": 97,
+    "only_reference": 85
+   },
+   "fallback": {
+    "failures": 237,
+    "reference_failures": 220,
+    "only_arm": 78,
+    "only_reference": 61
+   }
+  },
+  {
+   "per": 0.0035,
+   "shots": 6750,
+   "blocks": "0-26",
+   "bp": {
+    "failures": 317,
+    "reference_failures": 302,
+    "only_arm": 100,
+    "only_reference": 85
+   },
+   "fallback": {
+    "failures": 263,
+    "reference_failures": 247,
+    "only_arm": 82,
+    "only_reference": 66
+   }
+  },
+  {
+   "per": 0.004,
+   "shots": 2500,
+   "blocks": "0-9",
+   "bp": {
+    "failures": 482,
+    "reference_failures": 475,
+    "only_arm": 104,
+    "only_reference": 97
+   },
+   "fallback": {
+    "failures": 465,
+    "reference_failures": 445,
+    "only_arm": 102,
+    "only_reference": 82
+   }
+  }
+ ],
+ "pooled": {
+  "shots": 2152250,
+  "bp": {
+   "failures": 1730,
+   "reference_failures": 1627,
+   "only_arm": 542,
+   "only_reference": 439,
+   "p": 0.001116965681701582,
+   "ratio": 1.0633066994468348,
+   "ratio_lo": 1.0248716327777152,
+   "ratio_hi": 1.1029664926894458
+  },
+  "fallback": {
+   "failures": 1458,
+   "reference_failures": 1359,
+   "only_arm": 428,
+   "only_reference": 329,
+   "p": 0.00036180715487791563,
+   "ratio": 1.0728476821192052,
+   "ratio_lo": 1.0322910257936513,
+   "ratio_hi": 1.1147081257874847
+  }
+ }
+}

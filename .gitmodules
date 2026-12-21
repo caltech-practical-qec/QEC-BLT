@@ -1,0 +1,3 @@
+[submodule "QEC-Atom"]
+	path = QEC-Atom
+	url = ../QEC-Atom.git

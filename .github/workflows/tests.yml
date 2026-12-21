@@ -1,0 +1,65 @@
+# The tests that need no GPU, on every pull request and every push to main.
+name: tests
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+# A newer run of the same branch or pull request cancels the one before it.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  no-gpu:
+    name: tests without a GPU
+    # Skipped in a private repository, so it uses no Actions minutes there.
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      # The submodule is needed; the ML checkpoints are not fetched: the tests
+      # that read one skip without it.
+      - name: Check out with the submodule
+        uses: actions/checkout@v7
+        with:
+          submodules: true
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: |
+            pyproject.toml
+            */pyproject.toml
+
+      # The README's install without the GPU parts: torch's CPU build of the
+      # README's version (the ml extra's one package) and no cupy (GPU only).
+      # Without a license file gurobipy runs on its size-limited license, which
+      # solves the tests' small models.
+      - name: Install the submodule and the package
+        run: |
+          pip install torch==2.12.1 --index-url https://download.pytorch.org/whl/cpu
+          pip install -e "$(git config -f .gitmodules --get-regexp '^submodule\..*\.path$' | awk '{print $2}')"
+          pip install -e ".[deploy,dev,gurobi]"
+
+      # The per-machine CPU kernel, with the README's build line.
+      - name: Build the CPU kernel
+        run: |
+          cd "$(dirname "$(find src -name checkserial_bp.c)")"
+          gcc -O3 -ffast-math -march=native -shared -fPIC -o libcheckserial_bp.so ./*.c -lm
+
+      # -rs lists each skip with its reason.
+      - name: Run the tests that need no GPU
+        env:
+          CUDA_VISIBLE_DEVICES: ""
+        run: python -m pytest tests -m "not slow and not gpu" -rs

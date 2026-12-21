@@ -1,0 +1,82 @@
+{
+ "r04/ladder/patched": {
+  "converged": 507,
+  "logical_errors": 297,
+  "shots": 800
+ },
+ "r04/ladder/plain": {
+  "converged": 514,
+  "logical_errors": 288,
+  "shots": 800
+ },
+ "r04/ladder_mem/patched": {
+  "converged": 596,
+  "logical_errors": 207,
+  "shots": 800
+ },
+ "r04/ladder_mem/plain": {
+  "converged": 600,
+  "logical_errors": 202,
+  "shots": 800
+ },
+ "r04/pershot/plain": {
+  "converged": 540,
+  "logical_errors": 261,
+  "shots": 800
+ },
+ "r04/quorum2/plain": {
+  "converged": 538,
+  "logical_errors": 262,
+  "shots": 800
+ },
+ "r04/relay_mem/plain": {
+  "converged": 622,
+  "logical_errors": 178,
+  "shots": 800
+ },
+ "r04/small/plain": {
+  "converged": 540,
+  "logical_errors": 260,
+  "shots": 800
+ },
+ "steane/ladder/patched": {
+  "converged": 2761,
+  "logical_errors": 1139,
+  "shots": 3000
+ },
+ "steane/ladder/plain": {
+  "converged": 2755,
+  "logical_errors": 1142,
+  "shots": 3000
+ },
+ "steane/ladder_mem/patched": {
+  "converged": 2762,
+  "logical_errors": 1070,
+  "shots": 3000
+ },
+ "steane/ladder_mem/plain": {
+  "converged": 2757,
+  "logical_errors": 1077,
+  "shots": 3000
+ },
+ "steane/pershot/plain": {
+  "converged": 2728,
+  "logical_errors": 1108,
+  "shots": 3000
+ },
+ "steane/quorum2/plain": {
+  "converged": 2716,
+  "logical_errors": 1075,
+  "shots": 3000
+ },
+ "steane/relay_mem/plain": {
+  "converged": 2729,
+  "logical_errors": 1016,
+  "shots": 3000
+ },
+ "steane/small/plain": {
+  "converged": 2725,
+  "logical_errors": 1092,
+  "shots": 3000
+ }
+}

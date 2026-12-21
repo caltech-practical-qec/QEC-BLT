@@ -1,0 +1,35 @@
+{
+ "checkpoint": "checkpoints/epoch100-ema/gross144-final-v1-window-lossy-memZ-large.pt",
+ "code_path": "QEC-Atom/data/codes/gross_144_12_12.npz",
+ "imprint_model": {
+  "embed_dim": 512,
+  "num_heads": 16,
+  "num_layers": 8,
+  "hidden_factor": 2.5,
+  "activation": "SwiGLU",
+  "gated_attn": true,
+  "head_dim": null
+ },
+ "obs_model": {
+  "embed_dim": 1024,
+  "num_heads": 32,
+  "num_layers": 8,
+  "hidden_factor": 2.5,
+  "activation": "SwiGLU",
+  "gated_attn": true,
+  "head_dim": null
+ },
+ "commit_units": 3,
+ "buffer_units": 3,
+ "window_span": 1,
+ "lossless": false,
+ "imprint_osd": false,
+ "osd_order": 10,
+ "readout_gauge_fixing": "checkpoints/readout_gauge_window_onebit4_memZ.npz",
+ "runtime": {
+  "device": "cuda",
+  "autocast_bf16": true,
+  "compile_mode": "reduce-overhead"
+ },
+ "accept_margin": null
+}

@@ -1,0 +1,9 @@
+# ruff at the version of the dev environment; the QEC-Atom submodule is not ours to lint
+exclude: ^QEC-Atom/
+repos:
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.15.18
+    hooks:
+      - id: ruff-check
+        args: [--fix]
+      - id: ruff-format

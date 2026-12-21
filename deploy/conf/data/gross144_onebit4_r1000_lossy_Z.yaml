@@ -1,0 +1,23 @@
+# Example stream dataset (the default data config).
+code: gross_144_12_12
+shape: stream
+params:
+  memory_basis: Z
+  num_rounds: 1000
+  circuit_type: onebit
+  tele_period: 4
+noise:
+  p_reset: 0.001
+  p_meas: 0.001
+  p_data_meas: 0.001
+  p_dep_single: 0.001
+  p_dep_two: 0.001
+  p_dep_idle: 0.0001
+  p_loss_idle: 0.0001
+  p_loss_single: 0.001
+  p_loss_two: 0.001
+  loss_two_corr: 0.5
+path: gross_144_12_12/streams/memZ_r1000_onebit4_dep_1e-3_loss_1e-3_4096
+num_shots: 4096
+seed: 1601
+lookback_blocks: 1

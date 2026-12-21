@@ -1,0 +1,5 @@
+92c9bd30350bcd1b8f45ce61e18e44d793665607df8b54469f26a34c57d5d433  epoch100-ema/gross144-ablation-v1-joint-window-lossy-memZ-large.pt
+712406f00469301e646d10907bc2202cf9d422060772ec24cf476d8ec6606801  epoch100-ema/gross144-final-v1-full-lossy-memX-large.pt
+a466a0b793c126fb71fa98d1aaa81ae111186eeb0eb388934b143cf6e42a597d  epoch100-ema/gross144-final-v1-full-lossy-memZ-large.pt
+8578d07d29c7739f95410ccee60b95eecc66a4675a3a4970adae241bf5329a13  epoch100-ema/gross144-final-v1-window-lossy-memX-large.pt
+1c933a7b745df2485c83aa50912b3189673b7cec0b3de51e695f2722f6b01499  epoch100-ema/gross144-final-v1-window-lossy-memZ-large.pt

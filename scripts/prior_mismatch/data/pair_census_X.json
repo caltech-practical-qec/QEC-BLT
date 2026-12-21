@@ -1,0 +1,69 @@
+{
+ "basis": "X",
+ "singles": {
+  "locations": {
+   "classes": 401,
+   "locations": 28872
+  },
+  "status_nonzero": {
+   "classes": 0,
+   "locations": 0
+  },
+  "reachable": {
+   "classes": 0,
+   "locations": 0
+  },
+  "extra": {
+   "classes": 96,
+   "locations": 6912
+  },
+  "classes_ours_lacks": {
+   "classes": 2,
+   "locations": 144
+  }
+ },
+ "pair_classes": 5785196,
+ "pairs_on_two_wires": 416490804,
+ "checked": {
+  "classes": 5785196,
+  "pairs": 416490804
+ },
+ "status": {
+  "0": {
+   "classes": 5785196,
+   "pairs": 416490804
+  },
+  "1": {
+   "classes": 0,
+   "pairs": 0
+  },
+  "2": {
+   "classes": 0,
+   "pairs": 0
+  },
+  "3": {
+   "classes": 0,
+   "pairs": 0
+  }
+ },
+ "reachable": {
+  "classes": 0,
+  "pairs": 0
+ },
+ "extra_beyond_singles": {
+  "classes": 777,
+  "pairs": 55944
+ },
+ "extra_below_singles": {
+  "classes": 0,
+  "pairs": 0
+ },
+ "classes_beyond_singles": {
+  "classes": 0,
+  "pairs": 0
+ },
+ "logical_ours_nonzero": {
+  "classes": 0,
+  "pairs": 0
+ }
+}

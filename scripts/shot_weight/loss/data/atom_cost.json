@@ -1,0 +1,257 @@
+{
+ "rows": [
+  {
+   "memory": "Z",
+   "decoder": "ml",
+   "bins": [
+    25,
+    30,
+    35,
+    40,
+    45,
+    50,
+    55,
+    60
+   ],
+   "shots": 2800000,
+   "failures": 152868,
+   "odds_per_mechanism": 1.1287106414679953,
+   "odds_per_atom": 1.0696552728627122,
+   "atom_cost": 0.556150237329019,
+   "atom_cost_se": 0.011024378987897364
+  },
+  {
+   "memory": "Z",
+   "decoder": "bp",
+   "bins": [
+    30,
+    35,
+    40,
+    45,
+    50,
+    55,
+    60
+   ],
+   "shots": 2300000,
+   "failures": 13252,
+   "odds_per_mechanism": 1.1466216912990166,
+   "odds_per_atom": 1.0652946697590924,
+   "atom_cost": 0.4622969226169109,
+   "atom_cost_se": 0.022581546429704263
+  },
+  {
+   "memory": "Z",
+   "decoder": "bp_ml",
+   "bins": [
+    35,
+    40,
+    45,
+    50,
+    55,
+    60
+   ],
+   "shots": 1800000,
+   "failures": 11222,
+   "odds_per_mechanism": 1.1500445051611525,
+   "odds_per_atom": 1.0688480799623752,
+   "atom_cost": 0.4762603872335058,
+   "atom_cost_se": 0.02461161518244639
+  },
+  {
+   "memory": "Z",
+   "decoder": "ml_bp_ml",
+   "bins": [
+    35,
+    40,
+    45,
+    50,
+    55,
+    60
+   ],
+   "shots": 1800000,
+   "failures": 11370,
+   "odds_per_mechanism": 1.1492300151712298,
+   "odds_per_atom": 1.0686160775379683,
+   "atom_cost": 0.47712554711830185,
+   "atom_cost_se": 0.024611134564834443
+  },
+  {
+   "memory": "X",
+   "decoder": "ml",
+   "bins": [
+    25,
+    30,
+    35,
+    40,
+    45,
+    50,
+    55,
+    60
+   ],
+   "shots": 2800000,
+   "failures": 142662,
+   "odds_per_mechanism": 1.1377168682079093,
+   "odds_per_atom": 1.0629624926364358,
+   "atom_cost": 0.4732456565028136,
+   "atom_cost_se": 0.009162716517748215
+  },
+  {
+   "memory": "X",
+   "decoder": "bp",
+   "bins": [
+    30,
+    35,
+    40,
+    45,
+    50,
+    55,
+    60
+   ],
+   "shots": 2300000,
+   "failures": 12089,
+   "odds_per_mechanism": 1.1484197820572926,
+   "odds_per_atom": 1.0605003346329416,
+   "atom_cost": 0.42446801497825026,
+   "atom_cost_se": 0.021415447647868492
+  },
+  {
+   "memory": "X",
+   "decoder": "bp_ml",
+   "bins": [
+    35,
+    40,
+    45,
+    50,
+    55,
+    60
+   ],
+   "shots": 1800000,
+   "failures": 10372,
+   "odds_per_mechanism": 1.157666653473673,
+   "odds_per_atom": 1.0619680821519373,
+   "atom_cost": 0.41066399851556196,
+   "atom_cost_se": 0.02114925056893971
+  },
+  {
+   "memory": "X",
+   "decoder": "ml_bp_ml",
+   "bins": [
+    35,
+    40,
+    45,
+    50,
+    55,
+    60
+   ],
+   "shots": 1800000,
+   "failures": 10479,
+   "odds_per_mechanism": 1.1578829294093929,
+   "odds_per_atom": 1.061509450622383,
+   "atom_cost": 0.40719401668765276,
+   "atom_cost_se": 0.0208483385078759
+  },
+  {
+   "memory": "X+Z",
+   "decoder": "ml",
+   "bins": [
+    25,
+    30,
+    35,
+    40,
+    45,
+    50,
+    55,
+    60
+   ],
+   "shots": 5600000,
+   "failures": 295530,
+   "odds_per_mechanism": 1.1328041072459982,
+   "odds_per_atom": 1.0659463441908839,
+   "atom_cost": 0.5121491868356274,
+   "atom_cost_se": 0.007103460797363525
+  },
+  {
+   "memory": "X+Z",
+   "decoder": "bp",
+   "bins": [
+    30,
+    35,
+    40,
+    45,
+    50,
+    55,
+    60
+   ],
+   "shots": 4600000,
+   "failures": 25341,
+   "odds_per_mechanism": 1.147190083616522,
+   "odds_per_atom": 1.062543337528367,
+   "atom_cost": 0.4417956352634483,
+   "atom_cost_se": 0.015527975264508918
+  },
+  {
+   "memory": "X+Z",
+   "decoder": "bp_ml",
+   "bins": [
+    30,
+    35,
+    40,
+    45,
+    50,
+    55,
+    60
+   ],
+   "shots": 4600000,
+   "failures": 21645,
+   "odds_per_mechanism": 1.1533928079394498,
+   "odds_per_atom": 1.0650794222597662,
+   "atom_cost": 0.44180725809225196,
+   "atom_cost_se": 0.01611921817723549
+  },
+  {
+   "memory": "X+Z",
+   "decoder": "ml_bp_ml",
+   "bins": [
+    30,
+    35,
+    40,
+    45,
+    50,
+    55,
+    60
+   ],
+   "shots": 4600000,
+   "failures": 21895,
+   "odds_per_mechanism": 1.1532013636761975,
+   "odds_per_atom": 1.0647632290677829,
+   "atom_cost": 0.4402387497108334,
+   "atom_cost_se": 0.01598990273548303
+  }
+ ],
+ "meta": [
+  {
+   "label": "BP cascade",
+   "value": "loss_relay_vote_8ms_2026_11"
+  },
+  {
+   "label": "Its stages, in order",
+   "value": "LP2of9_c20, LP2of9_c40, LP2of9_c80, LR2of9_c240, LR2of9_c480, LR2of9_c960, LR2of9_c1920, LR2of9_c3860, R1of9_c3860"
+  },
+  {
+   "label": "ML decoder",
+   "value": "attn_lp_gross144_final_v1_lossy_mem{basis}_large"
+  },
+  {
+   "label": "ML margin",
+   "value": "5.0"
+  },
+  {
+   "label": "Atom loss",
+   "value": "yes"
+  },
+  {
+   "label": "Made by",
+   "value": "python -m scripts.shot_weight.figures"
+  }
+ ]
+}

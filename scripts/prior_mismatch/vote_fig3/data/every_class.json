@@ -1,0 +1,166 @@
+{
+ "what": "The X memory's shots decoded under the exact model in full: arm Eall (every class of the exact model, the classes ours lacks on columns of their own, each shot's own on at its exact probability) paired with Eoff (the same extended context, those classes off); and Eoff against E (the exact priors on the point's own context). Fallback scoring (the ML decoder behind every arm). Tag fig3, the blocks all three arms decoded.",
+ "cascade": "loss_relay_vote_8ms_2026_11",
+ "rows": [
+  {
+   "point": "X 0.2%",
+   "blocks": "0-3975",
+   "extension_columns": 144,
+   "shots": 994000,
+   "failures": {
+    "E": 205,
+    "Eoff": 215,
+    "Eall": 212
+   },
+   "eall_over_eoff": {
+    "both": 208,
+    "only_arm": 4,
+    "only_ref": 7,
+    "ratio": 0.986046511627907,
+    "lo": 0.9541038870505507,
+    "hi": 1.0173948672625892
+   },
+   "eoff_over_e": {
+    "both": 157,
+    "only_arm": 58,
+    "only_ref": 48,
+    "ratio": 1.048780487804878,
+    "lo": 0.9535795793725985,
+    "hi": 1.1563268766072505
+   }
+  },
+  {
+   "point": "X 0.25%",
+   "blocks": "0-639",
+   "extension_columns": 144,
+   "shots": 160000,
+   "failures": {
+    "E": 202,
+    "Eoff": 215,
+    "Eall": 216
+   },
+   "eall_over_eoff": {
+    "both": 205,
+    "only_arm": 11,
+    "only_ref": 10,
+    "ratio": 1.0046511627906978,
+    "lo": 0.9628058769524231,
+    "hi": 1.0489625381852192
+   },
+   "eoff_over_e": {
+    "both": 140,
+    "only_arm": 75,
+    "only_ref": 62,
+    "ratio": 1.0643564356435644,
+    "lo": 0.953296805982721,
+    "hi": 1.1882215963820515
+   }
+  },
+  {
+   "point": "X 0.3%",
+   "blocks": "0-131",
+   "extension_columns": 144,
+   "shots": 33000,
+   "failures": {
+    "E": 253,
+    "Eoff": 243,
+    "Eall": 241
+   },
+   "eall_over_eoff": {
+    "both": 226,
+    "only_arm": 15,
+    "only_ref": 17,
+    "ratio": 0.9917695473251029,
+    "lo": 0.9463884836045997,
+    "hi": 1.0389942507091463
+   },
+   "eoff_over_e": {
+    "both": 159,
+    "only_arm": 84,
+    "only_ref": 94,
+    "ratio": 0.9604743083003953,
+    "lo": 0.8645525141255498,
+    "hi": 1.0677631508366212
+   }
+  },
+  {
+   "point": "X 0.35%",
+   "blocks": "0-22",
+   "extension_columns": 144,
+   "shots": 5750,
+   "failures": {
+    "E": 250,
+    "Eoff": 259,
+    "Eall": 257
+   },
+   "eall_over_eoff": {
+    "both": 240,
+    "only_arm": 17,
+    "only_ref": 19,
+    "ratio": 0.9922779922779923,
+    "lo": 0.9470606174054277,
+    "hi": 1.0394570236057243
+   },
+   "eoff_over_e": {
+    "both": 180,
+    "only_arm": 79,
+    "only_ref": 70,
+    "ratio": 1.036,
+    "lo": 0.9427709435799375,
+    "hi": 1.1381817931605123
+   }
+  },
+  {
+   "point": "X 0.4%",
+   "blocks": "0-7",
+   "extension_columns": 135,
+   "shots": 2000,
+   "failures": {
+    "E": 378,
+    "Eoff": 385,
+    "Eall": 392
+   },
+   "eall_over_eoff": {
+    "both": 369,
+    "only_arm": 23,
+    "only_ref": 16,
+    "ratio": 1.018181818181818,
+    "lo": 0.9864143496682262,
+    "hi": 1.0520826475656277
+   },
+   "eoff_over_e": {
+    "both": 297,
+    "only_arm": 88,
+    "only_ref": 81,
+    "ratio": 1.0185185185185186,
+    "lo": 0.9527765210243057,
+    "hi": 1.0901058287869456
+   }
+  },
+  {
+   "point": "X, pooled",
+   "shots": 1194750,
+   "failures": {
+    "E": 1288,
+    "Eoff": 1317,
+    "Eall": 1318
+   },
+   "eall_over_eoff": {
+    "both": 1248,
+    "only_arm": 70,
+    "only_ref": 69,
+    "ratio": 1.0007593014426728,
+    "lo": 0.9833267133530635,
+    "hi": 1.0187420587821134
+   },
+   "eoff_over_e": {
+    "both": 933,
+    "only_arm": 384,
+    "only_ref": 355,
+    "ratio": 1.0225155279503106,
+    "lo": 0.9810611194676204,
+    "hi": 1.0651494112827629
+   }
+  }
+ ]
+}

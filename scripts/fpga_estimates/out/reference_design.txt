@@ -1,0 +1,4 @@
+== IBM's 144_12_12_Hdec.npz (trmue/relay at 5eb5b8fc)
+checks 1,008, variables 8,785, edges 30,672
+inputs of a check: most 35; mean over the 936 checks that have inputs 32.77; by size [(0, 72), (16, 72), (25, 72), (35, 792)]
+the design's LUTs an edge: 2,106,738 / 30,672 = 68.69; edges match: True

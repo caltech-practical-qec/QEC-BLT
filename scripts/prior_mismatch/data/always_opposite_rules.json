@@ -1,0 +1,59 @@
+{
+ "tag": "fig3",
+ "points": [
+  {
+   "basis": "Z",
+   "per": 0.002,
+   "readouts_differ": 144,
+   "final_data_readouts_among_them": 144,
+   "final_data_readouts": 144,
+   "locations_differ": 1008,
+   "case3_locations": 720
+  },
+  {
+   "basis": "Z",
+   "per": 0.0025,
+   "readouts_differ": 144,
+   "final_data_readouts_among_them": 144,
+   "final_data_readouts": 144,
+   "locations_differ": 1008,
+   "case3_locations": 720
+  },
+  {
+   "basis": "Z",
+   "per": 0.003,
+   "readouts_differ": 144,
+   "final_data_readouts_among_them": 144,
+   "final_data_readouts": 144,
+   "locations_differ": 1008,
+   "case3_locations": 720
+  },
+  {
+   "basis": "Z",
+   "per": 0.0035,
+   "readouts_differ": 144,
+   "final_data_readouts_among_them": 144,
+   "final_data_readouts": 144,
+   "locations_differ": 1008,
+   "case3_locations": 720
+  },
+  {
+   "basis": "Z",
+   "per": 0.004,
+   "readouts_differ": 144,
+   "final_data_readouts_among_them": 144,
+   "final_data_readouts": 144,
+   "locations_differ": 1008,
+   "case3_locations": 720
+  },
+  {
+   "basis": "X",
+   "per": 0.004,
+   "readouts_differ": 0,
+   "final_data_readouts_among_them": 0,
+   "final_data_readouts": 144,
+   "locations_differ": 0,
+   "case3_locations": 0
+  }
+ ]
+}

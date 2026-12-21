@@ -1,0 +1,14 @@
+== loss_relay_vote_8ms_2026_11 on the body window
+clock period 12 ns; sub-layers 24, 6 cycles each (72 ns); longest ladder 27 positions, sweep 28 cycles (336 ns)
+one iteration: 24 x 6 + 28 = 172 cycles, 2,064 ns
+one more cycle a sub-layer adds 288 ns an iteration, 14.0% of it: every read time scales by (24 C_sub + 28) / 172
+== reads
+LP2of9_c20: 9 passes, first leg 20, legs of 20; read at 20 iterations: 0.0413 ms (0.0346 ms without the sweeps)
+LP2of9_c40: 9 passes, first leg 40, legs of 20; read at 40 iterations: 0.0826 ms (0.0691 ms without the sweeps)
+LP2of9_c80: 9 passes, first leg 80, legs of 20; read at 80 iterations: 0.1651 ms (0.1382 ms without the sweeps)
+LR2of9_c240: 9 passes, first leg 80, legs of 20; read at 240 iterations: 0.4954 ms (0.4147 ms without the sweeps)
+LR2of9_c480: 9 passes, first leg 80, legs of 20; read at 480 iterations: 0.9907 ms (0.8294 ms without the sweeps)
+LR2of9_c960: 9 passes, first leg 80, legs of 20; read at 960 iterations: 1.9814 ms (1.6589 ms without the sweeps)
+LR2of9_c1920: 9 passes, first leg 80, legs of 20; read at 1920 iterations: 3.9629 ms (3.3178 ms without the sweeps)
+LR2of9_c3860: 9 passes, first leg 80, legs of 20; read at 3860 iterations: 7.9670 ms (6.6701 ms without the sweeps)
+R1of9_c3860: 9 passes, first leg 80, legs of 20; read at 3860 iterations: 7.9670 ms (6.6701 ms without the sweeps)

@@ -1,0 +1,32 @@
+# compiled kernels: libcheckserial_bp.so is a per-machine build
+*.so
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+# coverage data: every `pytest --cov` run rewrites it, and tracked it would mark
+# the tree dirty, which turns job.reuse off (deploy/reuse.py)
+.coverage
+.coverage.*
+# run outputs, sampled datasets
+runs/
+# local working notes
+notes/
+# trained ML decoder weights, fetched from the release (README.md); the weights'
+# checksums and the small files the shipped configs name are tracked
+checkpoints/*
+!checkpoints/SHA256SUMS
+!checkpoints/readout_gauge_*.npz
+!checkpoints/imprint_relations_*.npz
+data/precomputed/
+data/precomputed_smoke/
+# the DEM maps, cached by circuit structure (alg_decoder.problem.dem_map): rebuildable
+data/dem_maps/
+
+# the relay grid's per-shot arrays: large, and the code reproduces them
+scripts/bp-comparison/data_relay/*_shots.npz
+# circuits checked by scripts/logic-factor-graphs/, and its outputs: brought in by hand
+external-circuits/

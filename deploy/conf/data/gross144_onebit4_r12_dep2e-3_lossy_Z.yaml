@@ -1,0 +1,23 @@
+# Example full-shot dataset.
+code: gross_144_12_12
+shape: full_shot
+params:
+  memory_basis: Z
+  num_rounds: 12
+  circuit_type: onebit
+  tele_period: 4
+noise:
+  p_reset: 0.002
+  p_meas: 0.002
+  p_data_meas: 0.002
+  p_dep_single: 0.002
+  p_dep_two: 0.002
+  p_dep_idle: 0.0002
+  p_loss_idle: 0.0002
+  p_loss_single: 0.002
+  p_loss_two: 0.002
+  loss_two_corr: 0.5
+path: gross_144_12_12/memZ_r12_onebit4_dep_2e-3_loss_2e-3_1M
+num_shots: 1000000
+seed: 0
+lookback_blocks: 1

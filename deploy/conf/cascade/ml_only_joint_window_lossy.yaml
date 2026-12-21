@@ -1,0 +1,21 @@
+# Ablation of ml_only_window_lossy with the joint window model (Z memory only).
+shape: stream
+commit_units: 3
+buffer_units: 3
+entries:
+  - _target_: deploy.build.alg_stages
+    config: loss_relay_vote_8ms_2026_11
+    stages: all
+    batch_size: 256
+    late_from: 5
+    kinds: [prologue, epilogue]
+  - _target_: deploy.build.ml_stage
+    config: joint_window_lp_gross144_ablation_v1_lossy_mem${data.params.memory_basis}_large
+    batch_size: 256
+    kinds: [body]
+  - _target_: deploy.build.alg_block
+    config: loss_fallback_cpu_ip_2026_11
+    stages: all
+    batch_size: 32
+    kinds: [prologue, epilogue]
+    name: fallback

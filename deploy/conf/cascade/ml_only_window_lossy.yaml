@@ -1,0 +1,22 @@
+# BODY: ML alone, accepting every window.
+# PROLOGUE and EPILOGUE: the 8 ms vote relay, then the CPU fallback ending in the IP.
+shape: stream
+commit_units: 3
+buffer_units: 3
+entries:
+  - _target_: deploy.build.alg_stages
+    config: loss_relay_vote_8ms_2026_11
+    stages: all
+    batch_size: 256
+    late_from: 5
+    kinds: [prologue, epilogue]
+  - _target_: deploy.build.ml_stage
+    config: window_lp_gross144_final_v1_lossy_mem${data.params.memory_basis}_large
+    batch_size: 256
+    kinds: [body]
+  - _target_: deploy.build.alg_block
+    config: loss_fallback_cpu_ip_2026_11
+    stages: all
+    batch_size: 32
+    kinds: [prologue, epilogue]
+    name: fallback

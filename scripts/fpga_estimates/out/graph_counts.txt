@@ -1,0 +1,50 @@
+== body window of 24 rounds, gross code memory with atom loss
+checks 3,456, variable nodes 183,168 (Pauli 139,968, loss 43,200), edges 1,117,136
+inputs of a check: mean 323.2, least 125, most 347; from Pauli mechanisms mean 271.1, most 284; from loss mechanisms mean 52.1, most 63
+checks of a variable: mean 6.10, most 15
+== shared check logic, 24 sub-layers of 144 checks, the passes' colorings (seeds 0 to 8)
+coloring 0: sub-layers of 46,219 to 46,854 edges; shared logic 46,936 edges, 0.18% above the largest sub-layer
+coloring 1: sub-layers of 46,258 to 46,942 edges; shared logic 47,171 edges, 0.49% above the largest sub-layer
+coloring 2: sub-layers of 46,166 to 47,029 edges; shared logic 47,121 edges, 0.20% above the largest sub-layer
+coloring 3: sub-layers of 46,086 to 47,080 edges; shared logic 47,290 edges, 0.45% above the largest sub-layer
+coloring 4: sub-layers of 46,196 to 46,915 edges; shared logic 47,217 edges, 0.64% above the largest sub-layer
+coloring 5: sub-layers of 46,190 to 47,260 edges; shared logic 47,331 edges, 0.15% above the largest sub-layer
+coloring 6: sub-layers of 45,983 to 46,892 edges; shared logic 47,124 edges, 0.49% above the largest sub-layer
+coloring 7: sub-layers of 46,165 to 47,256 edges; shared logic 47,303 edges, 0.10% above the largest sub-layer
+coloring 8: sub-layers of 46,113 to 47,012 edges; shared logic 47,137 edges, 0.27% above the largest sub-layer
+over the passes: shared logic at most 47,331 edges, at most 0.64% above a coloring's largest sub-layer
+== every sub-layer count from 16 to 48, 9 colorings each
+16 sub-layers of 216.0 checks: shared logic at most 70,996 edges, at most 0.69% above the largest sub-layer
+17 sub-layers of 203.3 checks: shared logic at most 66,783 edges, at most 0.54% above the largest sub-layer
+18 sub-layers of 192.0 checks: shared logic at most 63,125 edges, at most 0.54% above the largest sub-layer
+19 sub-layers of 181.9 checks: shared logic at most 59,743 edges, at most 0.46% above the largest sub-layer
+20 sub-layers of 172.8 checks: shared logic at most 56,826 edges, at most 0.57% above the largest sub-layer
+21 sub-layers of 164.6 checks: shared logic at most 54,042 edges, at most 0.58% above the largest sub-layer
+22 sub-layers of 157.1 checks: shared logic at most 51,895 edges, at most 0.73% above the largest sub-layer
+23 sub-layers of 150.3 checks: shared logic at most 49,483 edges, at most 0.79% above the largest sub-layer
+24 sub-layers of 144.0 checks: shared logic at most 47,331 edges, at most 0.64% above the largest sub-layer
+25 sub-layers of 138.2 checks: shared logic at most 45,529 edges, at most 0.56% above the largest sub-layer
+26 sub-layers of 132.9 checks: shared logic at most 43,744 edges, at most 0.60% above the largest sub-layer
+27 sub-layers of 128.0 checks: shared logic at most 42,102 edges, at most 0.63% above the largest sub-layer
+28 sub-layers of 123.4 checks: shared logic at most 40,779 edges, at most 0.55% above the largest sub-layer
+29 sub-layers of 119.2 checks: shared logic at most 39,303 edges, at most 0.56% above the largest sub-layer
+30 sub-layers of 115.2 checks: shared logic at most 38,136 edges, at most 0.61% above the largest sub-layer
+31 sub-layers of 111.5 checks: shared logic at most 36,798 edges, at most 0.78% above the largest sub-layer
+32 sub-layers of 108.0 checks: shared logic at most 35,538 edges, at most 0.79% above the largest sub-layer
+33 sub-layers of 104.7 checks: shared logic at most 34,579 edges, at most 0.89% above the largest sub-layer
+34 sub-layers of 101.6 checks: shared logic at most 33,592 edges, at most 0.60% above the largest sub-layer
+35 sub-layers of 98.7 checks: shared logic at most 32,613 edges, at most 0.60% above the largest sub-layer
+36 sub-layers of 96.0 checks: shared logic at most 31,633 edges, at most 0.91% above the largest sub-layer
+37 sub-layers of 93.4 checks: shared logic at most 30,982 edges, at most 0.80% above the largest sub-layer
+38 sub-layers of 90.9 checks: shared logic at most 29,978 edges, at most 0.79% above the largest sub-layer
+39 sub-layers of 88.6 checks: shared logic at most 29,295 edges, at most 0.77% above the largest sub-layer
+40 sub-layers of 86.4 checks: shared logic at most 28,651 edges, at most 0.80% above the largest sub-layer
+41 sub-layers of 84.3 checks: shared logic at most 28,005 edges, at most 0.76% above the largest sub-layer
+42 sub-layers of 82.3 checks: shared logic at most 27,339 edges, at most 0.64% above the largest sub-layer
+43 sub-layers of 80.4 checks: shared logic at most 26,658 edges, at most 0.46% above the largest sub-layer
+44 sub-layers of 78.5 checks: shared logic at most 26,074 edges, at most 0.82% above the largest sub-layer
+45 sub-layers of 76.8 checks: shared logic at most 25,405 edges, at most 0.73% above the largest sub-layer
+46 sub-layers of 75.1 checks: shared logic at most 25,029 edges, at most 0.70% above the largest sub-layer
+47 sub-layers of 73.5 checks: shared logic at most 24,418 edges, at most 0.55% above the largest sub-layer
+48 sub-layers of 72.0 checks: shared logic at most 23,745 edges, at most 0.36% above the largest sub-layer
+over every count: at most 0.91% above the largest sub-layer

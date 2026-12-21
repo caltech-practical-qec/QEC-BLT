@@ -1,0 +1,40 @@
+# One job on one dataset with one cascade, launched one way.
+defaults:
+  - job: eval
+  - data: gross144_onebit4_r1000_lossy_Z
+  - cascade: ml5_relay1ms_ml_window_lossy
+  - launcher: local
+  - _self_
+
+# Datasets live at <data_root>/<data.path>.
+data_root: ${oc.env:DECODE_DATA_ROOT,data/precomputed}
+# Run directories live under it (hydra.run.dir below).
+run_root: runs
+# This process's rank and the number of ranks; the launchers set them.
+rank: 0
+world: 1
+# Set by the launcher when job.reuse finds a run to reuse (`source`, `prefix`).
+reused: null
+# The Gurobi license the ip stage reads (GRB_LICENSE_FILE); null leaves the
+# environment as it is.
+gurobi_license: ${oc.env:GRB_LICENSE_FILE,null}
+
+device:
+  # false: no budget, every entry stays loaded once used.
+  budget: true
+  # The most device memory the cascade's decoders may hold, in GiB; null takes
+  # budget_fraction of the device's total.
+  budget_gb: null
+  budget_fraction: 0.85
+
+hydra:
+  run:
+    dir: ${run_root}/${job.name}/${hydra:runtime.choices.data}/${hydra:runtime.choices.cascade}/${now:%Y-%m-%d_%H-%M-%S}
+  job:
+    chdir: false
+
+# Resource profile of eval and latency ranks (deploy/resources.py).
+profile:
+  # job/latency.yaml turns it off; profile.enabled=true wins.
+  enabled: ${oc.select:job.profile,true}
+  interval_s: 1.0

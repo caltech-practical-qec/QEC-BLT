@@ -1,0 +1,229 @@
+{
+ "run": {
+  "tag": "fig3",
+  "table": "scripts/prior_mismatch/vote_fig3_exact/data/ler_vs_per.json",
+  "exact_arm": {
+   "Z": "E",
+   "X": "Eall"
+  }
+ },
+ "rows": [
+  {
+   "basis": "X",
+   "per": 0.002,
+   "paper_p": 0.004,
+   "shots_decoded": 207,
+   "shots_undecoded": 0,
+   "point_shots": 994000,
+   "changed": 1,
+   "fail_only_without": 0,
+   "fail_only_with": 1,
+   "exact_rate": 0.00021327967806841045,
+   "change": -1.0060362173038228e-06,
+   "change_95": [
+    -4.27136543242733e-06,
+    1.488687877084345e-06
+   ],
+   "relative_95": [
+    -0.02002706245204135,
+    0.006979979951989806
+   ]
+  },
+  {
+   "basis": "X",
+   "per": 0.0025,
+   "paper_p": 0.005,
+   "shots_decoded": 67,
+   "shots_undecoded": 0,
+   "point_shots": 160000,
+   "changed": 1,
+   "fail_only_without": 0,
+   "fail_only_with": 1,
+   "exact_rate": 0.00135,
+   "change": -6.25e-06,
+   "change_95": [
+    -2.584293520450305e-05,
+    9.1401433393118e-06
+   ],
+   "relative_95": [
+    -0.019142914966298556,
+    0.0067704765476383705
+   ]
+  },
+  {
+   "basis": "X",
+   "per": 0.003,
+   "paper_p": 0.006,
+   "shots_decoded": 36,
+   "shots_undecoded": 0,
+   "point_shots": 33000,
+   "changed": 3,
+   "fail_only_without": 3,
+   "fail_only_with": 0,
+   "exact_rate": 0.007303030303030303,
+   "change": 9.09090909090909e-05,
+   "change_95": [
+    -7.155980812127542e-06,
+    0.00021070164024848242
+   ],
+   "relative_95": [
+    -0.000979864592531987,
+    0.028851261942738255
+   ]
+  },
+  {
+   "basis": "X",
+   "per": 0.0035,
+   "paper_p": 0.007,
+   "shots_decoded": 7,
+   "shots_undecoded": 0,
+   "point_shots": 5750,
+   "changed": 1,
+   "fail_only_without": 1,
+   "fail_only_with": 0,
+   "exact_rate": 0.044695652173913046,
+   "change": 0.00017391304347826088,
+   "change_95": [
+    -0.00021210106413115817,
+    0.0005263415526699678
+   ],
+   "relative_95": [
+    -0.004745451823946145,
+    0.011776124232888383
+   ]
+  },
+  {
+   "basis": "X",
+   "per": 0.004,
+   "paper_p": 0.008,
+   "shots_decoded": 6,
+   "shots_undecoded": 0,
+   "point_shots": 2000,
+   "changed": 0,
+   "fail_only_without": 0,
+   "fail_only_with": 0,
+   "exact_rate": 0.196,
+   "change": 0.0,
+   "change_95": [
+    -0.0007710581573315814,
+    0.000776303245826632
+   ],
+   "relative_95": [
+    -0.0039339701904672515,
+    0.003960730846054245
+   ]
+  },
+  {
+   "basis": "Z",
+   "per": 0.002,
+   "paper_p": 0.004,
+   "shots_decoded": 329,
+   "shots_undecoded": 0,
+   "point_shots": 1833250,
+   "changed": 0,
+   "fail_only_without": 0,
+   "fail_only_with": 0,
+   "exact_rate": 0.0001216418928133097,
+   "change": 0.0,
+   "change_95": [
+    -1.1762635277081484e-06,
+    1.170161088710102e-06
+   ],
+   "relative_95": [
+    -0.009669888395385483,
+    0.009619721147434056
+   ]
+  },
+  {
+   "basis": "Z",
+   "per": 0.0025,
+   "paper_p": 0.005,
+   "shots_decoded": 132,
+   "shots_undecoded": 0,
+   "point_shots": 275000,
+   "changed": 0,
+   "fail_only_without": 0,
+   "fail_only_with": 0,
+   "exact_rate": 0.0008909090909090909,
+   "change": 0.0,
+   "change_95": [
+    -7.731998480878844e-06,
+    7.696841466181433e-06
+   ],
+   "relative_95": [
+    -0.00867877380506809,
+    0.008639311849795486
+   ]
+  },
+  {
+   "basis": "Z",
+   "per": 0.003,
+   "paper_p": 0.006,
+   "shots_decoded": 19,
+   "shots_undecoded": 0,
+   "point_shots": 34750,
+   "changed": 0,
+   "fail_only_without": 0,
+   "fail_only_with": 0,
+   "exact_rate": 0.00641726618705036,
+   "change": 0.0,
+   "change_95": [
+    -5.589999948549134e-05,
+    5.529829591831985e-05
+   ],
+   "relative_95": [
+    -0.008710874359286207,
+    0.008617111135253878
+   ]
+  },
+  {
+   "basis": "Z",
+   "per": 0.0035,
+   "paper_p": 0.007,
+   "shots_decoded": 11,
+   "shots_undecoded": 0,
+   "point_shots": 6750,
+   "changed": 1,
+   "fail_only_without": 1,
+   "fail_only_with": 0,
+   "exact_rate": 0.03777777777777778,
+   "change": 0.00014814814814814815,
+   "change_95": [
+    -0.00019203137171703885,
+    0.0005051017582210569
+   ],
+   "relative_95": [
+    -0.005083183368980441,
+    0.013370340658792682
+   ]
+  },
+  {
+   "basis": "Z",
+   "per": 0.004,
+   "paper_p": 0.008,
+   "shots_decoded": 7,
+   "shots_undecoded": 0,
+   "point_shots": 2500,
+   "changed": 0,
+   "fail_only_without": 0,
+   "fail_only_with": 0,
+   "exact_rate": 0.1856,
+   "change": 0.0,
+   "change_95": [
+    -0.0006422288003196337,
+    0.0006488324528918068
+   ],
+   "relative_95": [
+    -0.0034602844844807855,
+    0.0034958645091153384
+   ]
+  }
+ ],
+ "totals": {
+  "shots_decoded": 821,
+  "shots_undecoded": 0,
+  "fail_only_without": 5,
+  "fail_only_with": 2
+ },
+ "largest_relative": 0.028851261942738255
+}

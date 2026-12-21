@@ -1,0 +1,316 @@
+{
+  "decoder": {
+    "stages": [
+      {
+        "kind": "gpu_bp_split",
+        "name": "S6n_c216",
+        "label": "G2S6n",
+        "note": "1/32 ms budget: one check type at a time, 6 layers, one ladder sweep before the first iteration, to 216 (0.031 ms)",
+        "knobs": {
+          "iters": 216,
+          "k": 6,
+          "algorithm": "hybrid",
+          "hybrid_sp_iters": 5,
+          "alpha_max": 1.0,
+          "alpha_tau": 4.0,
+          "offset": 0.0,
+          "latch_every": 1,
+          "check_order": 0,
+          "remove_frozen": true,
+          "cost_veto": null,
+          "pauli_jitter": 0.0,
+          "jitter_seed": null,
+          "soft_merge": "full",
+          "ladder_every": 1000,
+          "prior_scale": 1.0
+        }
+      },
+      {
+        "kind": "gpu_relay",
+        "name": "M_RS_c50",
+        "label": "G3MRS",
+        "note": "1/16 ms budget: relay, 24 layers, 20 plain iterations then legs of 10, two passes, each on a fixed cut of its own with its layers reshuffled, agree, to 50 (0.049 ms)",
+        "knobs": {
+          "k": 24,
+          "num_sets": 3,
+          "quorum": 3,
+          "gamma_center": 0.65,
+          "gamma_width": 0.6,
+          "leg_max_iter": 10,
+          "gamma0": 0.1,
+          "gamma0_iters": 20,
+          "alpha": 1.0,
+          "alpha_const": true,
+          "latch_every": 1,
+          "remove_frozen": true,
+          "check_order": -2,
+          "reshuffle": 1000001,
+          "seed": 12345,
+          "consensus": 2,
+          "pass_check_perm": true,
+          "pass_gamma_center": null,
+          "soft_merge": "full",
+          "ladder_every": 1,
+          "prior_scale": 1.0
+        }
+      },
+      {
+        "kind": "gpu_bp_split",
+        "name": "S12_c315",
+        "label": "G4S12",
+        "note": "1/8 ms budget: one check type at a time, 12 layers, to 315 (0.125 ms)",
+        "knobs": {
+          "iters": 315,
+          "k": 12,
+          "algorithm": "hybrid",
+          "hybrid_sp_iters": 5,
+          "alpha_max": 1.0,
+          "alpha_tau": 4.0,
+          "offset": 0.0,
+          "latch_every": 1,
+          "check_order": 0,
+          "remove_frozen": true,
+          "cost_veto": null,
+          "pauli_jitter": 0.0,
+          "jitter_seed": null,
+          "soft_merge": "full",
+          "ladder_every": 1,
+          "prior_scale": 1.0
+        }
+      },
+      {
+        "kind": "gpu_relay",
+        "name": "F_RQ_c255",
+        "label": "G5FRQ",
+        "note": "1/4 ms budget: relay, 24 layers, 30 plain iterations then legs of 15, two passes, each on a fixed cut of its own with its layers reshuffled, agree, to 255 (0.248 ms)",
+        "knobs": {
+          "k": 24,
+          "num_sets": 15,
+          "quorum": 3,
+          "gamma_center": 0.65,
+          "gamma_width": 0.6,
+          "leg_max_iter": 15,
+          "gamma0": 0.1,
+          "gamma0_iters": 30,
+          "alpha": 1.0,
+          "alpha_const": true,
+          "latch_every": 1,
+          "remove_frozen": true,
+          "check_order": -2,
+          "reshuffle": 1000001,
+          "seed": 12345,
+          "consensus": 2,
+          "pass_check_perm": true,
+          "pass_gamma_center": null,
+          "soft_merge": "full",
+          "ladder_every": 1,
+          "prior_scale": 1.0
+        }
+      },
+      {
+        "kind": "gpu_relay_agree",
+        "name": "A2of9_RL_c440",
+        "label": "T04A2RL",
+        "note": "1/2 ms budget: relay, 24 layers, 120 plain iterations then legs of 80, nine passes that differ only in their draws (leg gammas, fixed cut, layer sequence), accepted once any two of them agree, to 440 (0.428 ms)",
+        "knobs": {
+          "k": 24,
+          "num_sets": 4,
+          "quorum": 3,
+          "gamma_center": 0.25,
+          "gamma_width": 0.8,
+          "leg_max_iter": 80,
+          "gamma0": 0.1,
+          "gamma0_iters": 120,
+          "alpha": 1.0,
+          "alpha_const": true,
+          "latch_every": 1,
+          "remove_frozen": true,
+          "check_order": -2,
+          "reshuffle": 1000001,
+          "seed": 12345,
+          "consensus": 9,
+          "pass_check_perm": true,
+          "pass_gamma_center": null,
+          "soft_merge": "full",
+          "ladder_every": 1,
+          "prior_scale": 1.0,
+          "agree": 2
+        }
+      },
+      {
+        "kind": "gpu_relay_agree",
+        "name": "A2of9_RL_c1000",
+        "label": "T05A2RL",
+        "note": "1 ms budget: relay, 24 layers, 120 plain iterations then legs of 80, nine passes that differ only in their draws (leg gammas, fixed cut, layer sequence), accepted once any two of them agree, to 1000 (0.972 ms)",
+        "knobs": {
+          "k": 24,
+          "num_sets": 11,
+          "quorum": 3,
+          "gamma_center": 0.25,
+          "gamma_width": 0.8,
+          "leg_max_iter": 80,
+          "gamma0": 0.1,
+          "gamma0_iters": 120,
+          "alpha": 1.0,
+          "alpha_const": true,
+          "latch_every": 1,
+          "remove_frozen": true,
+          "check_order": -2,
+          "reshuffle": 1000001,
+          "seed": 12345,
+          "consensus": 9,
+          "pass_check_perm": true,
+          "pass_gamma_center": null,
+          "soft_merge": "full",
+          "ladder_every": 1,
+          "prior_scale": 1.0,
+          "agree": 2
+        }
+      },
+      {
+        "kind": "gpu_relay_agree",
+        "name": "A2of9_RL_c2040",
+        "label": "T06A2RL",
+        "note": "2 ms budget: relay, 24 layers, 120 plain iterations then legs of 80, nine passes that differ only in their draws (leg gammas, fixed cut, layer sequence), accepted once any two of them agree, to 2040 (1.983 ms)",
+        "knobs": {
+          "k": 24,
+          "num_sets": 24,
+          "quorum": 3,
+          "gamma_center": 0.25,
+          "gamma_width": 0.8,
+          "leg_max_iter": 80,
+          "gamma0": 0.1,
+          "gamma0_iters": 120,
+          "alpha": 1.0,
+          "alpha_const": true,
+          "latch_every": 1,
+          "remove_frozen": true,
+          "check_order": -2,
+          "reshuffle": 1000001,
+          "seed": 12345,
+          "consensus": 9,
+          "pass_check_perm": true,
+          "pass_gamma_center": null,
+          "soft_merge": "full",
+          "ladder_every": 1,
+          "prior_scale": 1.0,
+          "agree": 2
+        }
+      },
+      {
+        "kind": "gpu_relay_agree",
+        "name": "A2of9_RL_c4040",
+        "label": "T07A2RL",
+        "note": "4 ms budget: relay, 24 layers, 120 plain iterations then legs of 80, nine passes that differ only in their draws (leg gammas, fixed cut, layer sequence), accepted once any two of them agree, to 4040 (3.927 ms)",
+        "knobs": {
+          "k": 24,
+          "num_sets": 49,
+          "quorum": 3,
+          "gamma_center": 0.25,
+          "gamma_width": 0.8,
+          "leg_max_iter": 80,
+          "gamma0": 0.1,
+          "gamma0_iters": 120,
+          "alpha": 1.0,
+          "alpha_const": true,
+          "latch_every": 1,
+          "remove_frozen": true,
+          "check_order": -2,
+          "reshuffle": 1000001,
+          "seed": 12345,
+          "consensus": 9,
+          "pass_check_perm": true,
+          "pass_gamma_center": null,
+          "soft_merge": "full",
+          "ladder_every": 1,
+          "prior_scale": 1.0,
+          "agree": 2
+        }
+      },
+      {
+        "kind": "gpu_relay_agree",
+        "name": "A1of9_RL_c4040",
+        "label": "T08A1RL",
+        "note": "4 ms budget: relay, 24 layers, 120 plain iterations then legs of 80, nine passes that differ only in their draws (leg gammas, fixed cut, layer sequence), accepted from the first of them, in their order, to accept, to 4040 (3.927 ms)",
+        "knobs": {
+          "k": 24,
+          "num_sets": 49,
+          "quorum": 3,
+          "gamma_center": 0.25,
+          "gamma_width": 0.8,
+          "leg_max_iter": 80,
+          "gamma0": 0.1,
+          "gamma0_iters": 120,
+          "alpha": 1.0,
+          "alpha_const": true,
+          "latch_every": 1,
+          "remove_frozen": true,
+          "check_order": -2,
+          "reshuffle": 1000001,
+          "seed": 12345,
+          "consensus": 9,
+          "pass_check_perm": true,
+          "pass_gamma_center": null,
+          "soft_merge": "full",
+          "ladder_every": 1,
+          "prior_scale": 1.0,
+          "agree": 1
+        }
+      }
+    ],
+    "blend_alpha": 1.0,
+    "loss_model": {
+      "correlation_patches": false
+    }
+  },
+  "execution": {
+    "devices": "all",
+    "resident": "all",
+    "stages": {
+      "S6n_c216": {
+        "chunk_size": 64,
+        "chunk_scale": 1,
+        "stops": null,
+        "stop_piece": null,
+        "graph_segment": 0,
+        "exit_every": 5
+      },
+      "M_RS_c50": {
+        "batch_size": 128,
+        "chunk_size": 512
+      },
+      "S12_c315": {
+        "chunk_size": 64,
+        "chunk_scale": 1,
+        "stops": null,
+        "stop_piece": null,
+        "graph_segment": 0,
+        "exit_every": 5
+      },
+      "F_RQ_c255": {
+        "batch_size": 128,
+        "chunk_size": 512
+      },
+      "A2of9_RL_c440": {
+        "batch_size": 64,
+        "chunk_size": 512
+      },
+      "A2of9_RL_c1000": {
+        "batch_size": 32,
+        "chunk_size": 512
+      },
+      "A2of9_RL_c2040": {
+        "batch_size": 32,
+        "chunk_size": 512
+      },
+      "A2of9_RL_c4040": {
+        "batch_size": 32,
+        "chunk_size": 512
+      },
+      "A1of9_RL_c4040": {
+        "batch_size": 32,
+        "chunk_size": 512
+      }
+    }
+  }
+}

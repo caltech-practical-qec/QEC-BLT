@@ -1,0 +1,18 @@
+# Decode the dataset's items (or the first num_eval) through the cascade.
+name: eval
+num_eval: null
+# The dataset index of the first item decoded; the run holds the items from
+# eval_start up to num_eval. A run that continues another needs its own run dir.
+eval_start: 0
+prefetch: 2
+# Rounds an id may wait in a cascade buffer before it launches partial; null waits.
+patience: 4.0
+progress: true
+# Items per part of a rank, one shard each; a rerun skips written parts. null: one.
+part_items: null
+# Full shots only: take the leading entries from a finished sibling run and decode
+# only the shots they rejected (deploy/reuse.py).
+reuse: false
+# The containers of a reusing run; null: launcher.containers times the share of
+# the shots left to decode.
+reuse_containers: null

@@ -1,0 +1,254 @@
+{
+  "decoder": {
+    "stages": [
+      {
+        "kind": "gpu_relay_largest",
+        "name": "LP2of9_c20",
+        "label": "LP2c20",
+        "note": "1/16 ms budget: the relay's first leg alone, 9 passes, the largest group of 2 or more, to 20 (0.041 ms)",
+        "knobs": {
+          "k": 24,
+          "num_sets": 0,
+          "quorum": 1,
+          "gamma_center": 0.25,
+          "gamma_width": 0.8,
+          "leg_max_iter": 20,
+          "gamma0": 0.1,
+          "gamma0_iters": 20,
+          "alpha": 1.0,
+          "alpha_const": true,
+          "latch_every": 1,
+          "remove_frozen": true,
+          "check_order": -2,
+          "reshuffle": 1000001,
+          "seed": 12345,
+          "consensus": 9,
+          "pass_check_perm": true,
+          "pass_gamma_center": null,
+          "soft_merge": "full",
+          "ladder_every": 1,
+          "prior_scale": 1.0,
+          "agree": 2
+        }
+      },
+      {
+        "kind": "gpu_relay_largest",
+        "name": "LP2of9_c40",
+        "label": "LP2c40",
+        "note": "1/8 ms budget: the relay's first leg alone, 9 passes, the largest group of 2 or more, to 40 (0.083 ms)",
+        "knobs": {
+          "k": 24,
+          "num_sets": 0,
+          "quorum": 1,
+          "gamma_center": 0.25,
+          "gamma_width": 0.8,
+          "leg_max_iter": 20,
+          "gamma0": 0.1,
+          "gamma0_iters": 40,
+          "alpha": 1.0,
+          "alpha_const": true,
+          "latch_every": 1,
+          "remove_frozen": true,
+          "check_order": -2,
+          "reshuffle": 1000001,
+          "seed": 12345,
+          "consensus": 9,
+          "pass_check_perm": true,
+          "pass_gamma_center": null,
+          "soft_merge": "full",
+          "ladder_every": 1,
+          "prior_scale": 1.0,
+          "agree": 2
+        }
+      },
+      {
+        "kind": "gpu_relay_largest",
+        "name": "LP2of9_c80",
+        "label": "LP2c80",
+        "note": "1/4 ms budget: the relay's first leg alone, 9 passes, the largest group of 2 or more, to 80 (0.165 ms)",
+        "knobs": {
+          "k": 24,
+          "num_sets": 0,
+          "quorum": 1,
+          "gamma_center": 0.25,
+          "gamma_width": 0.8,
+          "leg_max_iter": 20,
+          "gamma0": 0.1,
+          "gamma0_iters": 80,
+          "alpha": 1.0,
+          "alpha_const": true,
+          "latch_every": 1,
+          "remove_frozen": true,
+          "check_order": -2,
+          "reshuffle": 1000001,
+          "seed": 12345,
+          "consensus": 9,
+          "pass_check_perm": true,
+          "pass_gamma_center": null,
+          "soft_merge": "full",
+          "ladder_every": 1,
+          "prior_scale": 1.0,
+          "agree": 2
+        }
+      },
+      {
+        "kind": "gpu_relay_largest",
+        "name": "LR2of9_c240",
+        "label": "LR2c240",
+        "note": "1/2 ms budget: relay (first leg 80, legs of 20), 9 passes, the largest group of 2 or more, to 240 (0.495 ms)",
+        "knobs": {
+          "k": 24,
+          "num_sets": 8,
+          "quorum": 3,
+          "gamma_center": 0.25,
+          "gamma_width": 0.8,
+          "leg_max_iter": 20,
+          "gamma0": 0.1,
+          "gamma0_iters": 80,
+          "alpha": 1.0,
+          "alpha_const": true,
+          "latch_every": 1,
+          "remove_frozen": true,
+          "check_order": -2,
+          "reshuffle": 1000001,
+          "seed": 12345,
+          "consensus": 9,
+          "pass_check_perm": true,
+          "pass_gamma_center": null,
+          "soft_merge": "full",
+          "ladder_every": 1,
+          "prior_scale": 1.0,
+          "agree": 2
+        }
+      },
+      {
+        "kind": "gpu_relay_largest",
+        "name": "LR2of9_c480",
+        "label": "LR2c480",
+        "note": "1 ms budget: relay (first leg 80, legs of 20), 9 passes, the largest group of 2 or more, to 480 (0.991 ms)",
+        "knobs": {
+          "k": 24,
+          "num_sets": 20,
+          "quorum": 3,
+          "gamma_center": 0.25,
+          "gamma_width": 0.8,
+          "leg_max_iter": 20,
+          "gamma0": 0.1,
+          "gamma0_iters": 80,
+          "alpha": 1.0,
+          "alpha_const": true,
+          "latch_every": 1,
+          "remove_frozen": true,
+          "check_order": -2,
+          "reshuffle": 1000001,
+          "seed": 12345,
+          "consensus": 9,
+          "pass_check_perm": true,
+          "pass_gamma_center": null,
+          "soft_merge": "full",
+          "ladder_every": 1,
+          "prior_scale": 1.0,
+          "agree": 2
+        }
+      },
+      {
+        "kind": "gpu_relay_largest",
+        "name": "LR2of9_c960",
+        "label": "LR2c960",
+        "note": "2 ms budget: relay (first leg 80, legs of 20), 9 passes, the largest group of 2 or more, to 960 (1.981 ms)",
+        "knobs": {
+          "k": 24,
+          "num_sets": 44,
+          "quorum": 3,
+          "gamma_center": 0.25,
+          "gamma_width": 0.8,
+          "leg_max_iter": 20,
+          "gamma0": 0.1,
+          "gamma0_iters": 80,
+          "alpha": 1.0,
+          "alpha_const": true,
+          "latch_every": 1,
+          "remove_frozen": true,
+          "check_order": -2,
+          "reshuffle": 1000001,
+          "seed": 12345,
+          "consensus": 9,
+          "pass_check_perm": true,
+          "pass_gamma_center": null,
+          "soft_merge": "full",
+          "ladder_every": 1,
+          "prior_scale": 1.0,
+          "agree": 2
+        }
+      },
+      {
+        "kind": "gpu_relay_agree",
+        "name": "R1of9_c960",
+        "label": "R1c960",
+        "note": "2 ms budget: the same relay, 9 passes, the first that accepts, to 960 (1.981 ms)",
+        "knobs": {
+          "k": 24,
+          "num_sets": 44,
+          "quorum": 3,
+          "gamma_center": 0.25,
+          "gamma_width": 0.8,
+          "leg_max_iter": 20,
+          "gamma0": 0.1,
+          "gamma0_iters": 80,
+          "alpha": 1.0,
+          "alpha_const": true,
+          "latch_every": 1,
+          "remove_frozen": true,
+          "check_order": -2,
+          "reshuffle": 1000001,
+          "seed": 12345,
+          "consensus": 9,
+          "pass_check_perm": true,
+          "pass_gamma_center": null,
+          "soft_merge": "full",
+          "ladder_every": 1,
+          "prior_scale": 1.0,
+          "agree": 1
+        }
+      }
+    ],
+    "blend_alpha": 1.0,
+    "loss_model": {
+      "correlation_patches": true
+    }
+  },
+  "execution": {
+    "devices": "all",
+    "resident": "all",
+    "stages": {
+      "LP2of9_c20": {
+        "batch_size": 64,
+        "chunk_size": 512
+      },
+      "LP2of9_c40": {
+        "batch_size": 64,
+        "chunk_size": 512
+      },
+      "LP2of9_c80": {
+        "batch_size": 32,
+        "chunk_size": 512
+      },
+      "LR2of9_c240": {
+        "batch_size": 32,
+        "chunk_size": 512
+      },
+      "LR2of9_c480": {
+        "batch_size": 32,
+        "chunk_size": 512
+      },
+      "LR2of9_c960": {
+        "batch_size": 16,
+        "chunk_size": 512
+      },
+      "R1of9_c960": {
+        "batch_size": 16,
+        "chunk_size": 512
+      }
+    }
+  }
+}

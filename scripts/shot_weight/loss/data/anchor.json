@@ -1,0 +1,338 @@
+{
+ "rows": [
+  {
+   "memory": "Z",
+   "p": 0.0025,
+   "count": "ml_wrong",
+   "model": 405,
+   "model_shots": 16000,
+   "model_rate": 0.0253125,
+   "tableau": 962,
+   "tableau_shots": 40000,
+   "tableau_rate": 0.02405,
+   "p_fisher": 0.37957933762249524
+  },
+  {
+   "memory": "Z",
+   "p": 0.0025,
+   "count": "wrong_accepts",
+   "model": 16,
+   "model_shots": 16000,
+   "model_rate": 0.001,
+   "tableau": 40,
+   "tableau_shots": 40000,
+   "tableau_rate": 0.001,
+   "p_fisher": 1.0
+  },
+  {
+   "memory": "Z",
+   "p": 0.0025,
+   "count": "unaccepted",
+   "model": 4,
+   "model_shots": 16000,
+   "model_rate": 0.00025,
+   "tableau": 11,
+   "tableau_shots": 40000,
+   "tableau_rate": 0.000275,
+   "p_fisher": 1.0
+  },
+  {
+   "memory": "Z",
+   "p": 0.0025,
+   "count": "bp_ml_wrong",
+   "model": 17,
+   "model_shots": 16000,
+   "model_rate": 0.0010625,
+   "tableau": 43,
+   "tableau_shots": 40000,
+   "tableau_rate": 0.001075,
+   "p_fisher": 1.0
+  },
+  {
+   "memory": "Z",
+   "p": 0.0025,
+   "count": "accepted_by_LP2c20",
+   "model": 5014,
+   "model_shots": 16000,
+   "model_rate": 0.313375,
+   "tableau": 12478,
+   "tableau_shots": 40000,
+   "tableau_rate": 0.31195,
+   "p_fisher": 0.7467450548982345
+  },
+  {
+   "memory": "Z",
+   "p": 0.0025,
+   "count": "accepted_by_LP2c40",
+   "model": 11314,
+   "model_shots": 16000,
+   "model_rate": 0.707125,
+   "tableau": 28397,
+   "tableau_shots": 40000,
+   "tableau_rate": 0.709925,
+   "p_fisher": 0.5098597062278869
+  },
+  {
+   "memory": "Z",
+   "p": 0.0025,
+   "count": "accepted_by_LP2c80",
+   "model": 14020,
+   "model_shots": 16000,
+   "model_rate": 0.87625,
+   "tableau": 35049,
+   "tableau_shots": 40000,
+   "tableau_rate": 0.876225,
+   "p_fisher": 1.0
+  },
+  {
+   "memory": "Z",
+   "p": 0.0025,
+   "count": "accepted_by_LR2c240",
+   "model": 15194,
+   "model_shots": 16000,
+   "model_rate": 0.949625,
+   "tableau": 37939,
+   "tableau_shots": 40000,
+   "tableau_rate": 0.948475,
+   "p_fisher": 0.5957468662492997
+  },
+  {
+   "memory": "Z",
+   "p": 0.0025,
+   "count": "accepted_by_LR2c480",
+   "model": 15803,
+   "model_shots": 16000,
+   "model_rate": 0.9876875,
+   "tableau": 39435,
+   "tableau_shots": 40000,
+   "tableau_rate": 0.985875,
+   "p_fisher": 0.09787665780390595
+  },
+  {
+   "memory": "Z",
+   "p": 0.0025,
+   "count": "accepted_by_LR2c960",
+   "model": 15932,
+   "model_shots": 16000,
+   "model_rate": 0.99575,
+   "tableau": 39814,
+   "tableau_shots": 40000,
+   "tableau_rate": 0.99535,
+   "p_fisher": 0.5776613254931295
+  },
+  {
+   "memory": "Z",
+   "p": 0.0025,
+   "count": "accepted_by_LR2c1920",
+   "model": 15978,
+   "model_shots": 16000,
+   "model_rate": 0.998625,
+   "tableau": 39929,
+   "tableau_shots": 40000,
+   "tableau_rate": 0.998225,
+   "p_fisher": 0.3578590215618149
+  },
+  {
+   "memory": "Z",
+   "p": 0.0025,
+   "count": "accepted_by_LR2c3860",
+   "model": 15991,
+   "model_shots": 16000,
+   "model_rate": 0.9994375,
+   "tableau": 39971,
+   "tableau_shots": 40000,
+   "tableau_rate": 0.999275,
+   "p_fisher": 0.5925937437486488
+  },
+  {
+   "memory": "Z",
+   "p": 0.0025,
+   "count": "accepted_by_R1c3860",
+   "model": 15996,
+   "model_shots": 16000,
+   "model_rate": 0.99975,
+   "tableau": 39989,
+   "tableau_shots": 40000,
+   "tableau_rate": 0.999725,
+   "p_fisher": 1.0
+  },
+  {
+   "memory": "Z",
+   "p": 0.003,
+   "count": "ml_wrong",
+   "model": 1155,
+   "model_shots": 8000,
+   "model_rate": 0.144375,
+   "tableau": 1123,
+   "tableau_shots": 8000,
+   "tableau_rate": 0.140375,
+   "p_fisher": 0.48308931002455663
+  },
+  {
+   "memory": "Z",
+   "p": 0.003,
+   "count": "wrong_accepts",
+   "model": 31,
+   "model_shots": 8000,
+   "model_rate": 0.003875,
+   "tableau": 19,
+   "tableau_shots": 8000,
+   "tableau_rate": 0.002375,
+   "p_fisher": 0.11834463820495579
+  },
+  {
+   "memory": "Z",
+   "p": 0.003,
+   "count": "unaccepted",
+   "model": 30,
+   "model_shots": 8000,
+   "model_rate": 0.00375,
+   "tableau": 32,
+   "tableau_shots": 8000,
+   "tableau_rate": 0.004,
+   "p_fisher": 0.8988802100284418
+  },
+  {
+   "memory": "Z",
+   "p": 0.003,
+   "count": "bp_ml_wrong",
+   "model": 47,
+   "model_shots": 8000,
+   "model_rate": 0.005875,
+   "tableau": 37,
+   "tableau_shots": 8000,
+   "tableau_rate": 0.004625,
+   "p_fisher": 0.3248582158229025
+  },
+  {
+   "memory": "Z",
+   "p": 0.003,
+   "count": "accepted_by_LP2c20",
+   "model": 530,
+   "model_shots": 8000,
+   "model_rate": 0.06625,
+   "tableau": 567,
+   "tableau_shots": 8000,
+   "tableau_rate": 0.070875,
+   "p_fisher": 0.2600650116878817
+  },
+  {
+   "memory": "Z",
+   "p": 0.003,
+   "count": "accepted_by_LP2c40",
+   "model": 2712,
+   "model_shots": 8000,
+   "model_rate": 0.339,
+   "tableau": 2768,
+   "tableau_shots": 8000,
+   "tableau_rate": 0.346,
+   "p_fisher": 0.3595247014504478
+  },
+  {
+   "memory": "Z",
+   "p": 0.003,
+   "count": "accepted_by_LP2c80",
+   "model": 4920,
+   "model_shots": 8000,
+   "model_rate": 0.615,
+   "tableau": 4998,
+   "tableau_shots": 8000,
+   "tableau_rate": 0.62475,
+   "p_fisher": 0.2098215086002368
+  },
+  {
+   "memory": "Z",
+   "p": 0.003,
+   "count": "accepted_by_LR2c240",
+   "model": 6226,
+   "model_shots": 8000,
+   "model_rate": 0.77825,
+   "tableau": 6337,
+   "tableau_shots": 8000,
+   "tableau_rate": 0.792125,
+   "p_fisher": 0.034210865387076135
+  },
+  {
+   "memory": "Z",
+   "p": 0.003,
+   "count": "accepted_by_LR2c480",
+   "model": 7273,
+   "model_shots": 8000,
+   "model_rate": 0.909125,
+   "tableau": 7414,
+   "tableau_shots": 8000,
+   "tableau_rate": 0.92675,
+   "p_fisher": 5.4383120665960674e-05
+  },
+  {
+   "memory": "Z",
+   "p": 0.003,
+   "count": "accepted_by_LR2c960",
+   "model": 7700,
+   "model_shots": 8000,
+   "model_rate": 0.9625,
+   "tableau": 7752,
+   "tableau_shots": 8000,
+   "tableau_rate": 0.969,
+   "p_fisher": 0.0265451815325173
+  },
+  {
+   "memory": "Z",
+   "p": 0.003,
+   "count": "accepted_by_LR2c1920",
+   "model": 7869,
+   "model_shots": 8000,
+   "model_rate": 0.983625,
+   "tableau": 7892,
+   "tableau_shots": 8000,
+   "tableau_rate": 0.9865,
+   "p_fisher": 0.15148038013512402
+  },
+  {
+   "memory": "Z",
+   "p": 0.003,
+   "count": "accepted_by_LR2c3860",
+   "model": 7940,
+   "model_shots": 8000,
+   "model_rate": 0.9925,
+   "tableau": 7944,
+   "tableau_shots": 8000,
+   "tableau_rate": 0.993,
+   "p_fisher": 0.7799583492029547
+  },
+  {
+   "memory": "Z",
+   "p": 0.003,
+   "count": "accepted_by_R1c3860",
+   "model": 7970,
+   "model_shots": 8000,
+   "model_rate": 0.99625,
+   "tableau": 7968,
+   "tableau_shots": 8000,
+   "tableau_rate": 0.996,
+   "p_fisher": 0.8988802100284418
+  }
+ ],
+ "meta": [
+  {
+   "label": "Z 0.0025",
+   "value": "model: anchor's gross144_z_r12_onebit4_loss0.0025_n16000_s20261126.npz; tableau: the prior-mismatch study's gross144_z_r12_onebit4_dep0.0025_ls0.0025_l20.0025_c0.5_li0.00025, blocks 0 to 159 (160), records loss_relay_vote_8ms_2026_11/arm_A and ml"
+  },
+  {
+   "label": "Z 0.003",
+   "value": "model: anchor's gross144_z_r12_onebit4_loss0.003_n8000_s20261126.npz; tableau: the prior-mismatch study's gross144_z_r12_onebit4_dep0.003_ls0.003_l20.003_c0.5_li0.0003, blocks 0 to 31 (32), records loss_relay_vote_8ms_2026_11/arm_A and ml"
+  },
+  {
+   "label": "Counts",
+   "value": "ml_wrong: the ML decoder alone wrong; wrong_accepts: the cascade accepted with the wrong logical flip; unaccepted: no read accepted; bp_ml_wrong: a wrong accept, or no accept and the ML decoder wrong; accepted_by_<read>: accepted by that read or an earlier one"
+  },
+  {
+   "label": "Test",
+   "value": "p_fisher: two-sided Fisher exact test on the 2 x 2 table of shots counted and not counted, model against tableau"
+  },
+  {
+   "label": "Made by",
+   "value": "python -m scripts.shot_weight.anchor_table"
+  }
+ ]
+}

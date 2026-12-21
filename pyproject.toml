@@ -1,0 +1,147 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qec-blt"
+version = "0.1.0"
+description = "Decoding atom-loss QEC circuits: alg_decoder (the loss-aware BP decoder: GPU ladder BP and relay stages, CPU strategies and an IP composed into cascades, on one DEM), ml_decoder (the learned full-shot and window decoders), decoder_eval (the decoder protocols and the evaluation that runs them in cascades) and deploy (the Hydra entry that builds and runs those evaluations locally or on Modal)."
+requires-python = ">=3.11"
+readme = "README.md"
+authors = [
+    {name = "Ryan Liu"},
+    {name = "Zachary Mann"},
+    {name = "Lucas Tecot"},
+    {name = "Muzhou Ma"},
+    {name = "Cho-Jui Hsieh"},
+    {name = "Hsin-Yuan Huang"},
+    {name = "Aditya Bhardwaj"},
+]
+
+# qec_atom is not listed: it is the QEC-Atom submodule, not published on PyPI,
+# installed first with `pip install ./QEC-Atom`.
+dependencies = [
+    "numpy>=2.0",
+    "scipy",
+    "stim>=1.15.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pytest-cov",
+    "pre-commit",
+    # the version of the ruff hook in .pre-commit-config.yaml
+    "ruff==0.15.18",
+    # the version the strict mypy run is kept clean with
+    "mypy==2.3.1",
+    "ipykernel",
+]
+# CuPy, for the GPU stages; on a GPU host without it the GPU tests fail, not skip.
+# It installs beside torch's CUDA 13 wheels (`nvidia-*` and `nvidia-*-cu12` do not
+# collide), and then finds its CUDA 12 cuBLAS only once torch is imported.
+# Below 14.3: that release needs cuda-bindings below 13, torch's cu130 wheels need 13,
+# and pip then replaces the installed torch with an older build.
+cupy = [
+    "cupy-cuda12x<14.3",
+]
+# The ML decoders (src/ml_decoder). They also need QEC-Atom and its checkout's
+# `data/groups/`, the group dumps whose irreps fix the GroupRoPE rotation tables.
+ml = [
+    "torch",
+]
+# Gurobi, for the ip stage (src/alg_decoder/ip.py); needs a license at run time.
+gurobi = [
+    "gurobipy",
+]
+# deploy: the Hydra entry, the LMDB datasets and the Modal launcher
+# (`modal token new` once to use it).
+deploy = [
+    "hydra-core",
+    "omegaconf",
+    "lmdb",
+    "modal",
+    "psutil",
+    "tqdm",
+]
+
+# A regular install compiles the C kernel (setup.py); an editable install leaves it
+# to be built in place (README.md).
+
+# The decoders and decoder_eval under src/; deploy at the repository root.
+[tool.setuptools.packages.find]
+where = [".", "src"]
+include = ["alg_decoder*", "decoder_eval*", "deploy*", "ml_decoder*"]
+
+# The files the packages read beside their modules: the shipped configs, the CUDA
+# sources the GPU stages compile at run time, the C kernel's sources and the Hydra
+# configs.
+[tool.setuptools.package-data]
+alg_decoder = ["configs/*.json", "gpu/kernels/cuda/*.cuh"]
+"alg_decoder.cpu.kernels" = ["*.c", "*.h"]
+ml_decoder = ["configs/*.json"]
+deploy = ["conf/**/*.yaml"]
+
+# Ruff (lint + format)
+# Rule set: pyflakes (F), pycodestyle errors+warnings (E, W), isort (I),
+# pydocstyle (D), over the whole repository but the QEC-Atom submodule.
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+src = [".", "src"]
+extend-exclude = ["QEC-Atom", "notes"]
+
+[tool.ruff.lint]
+# QEC-Atom's rule set (its pyproject.toml), so the two repositories read alike
+select = ["F", "E", "W", "I", "D"]
+ignore = [
+    "E741", "D417", "D401", "D400", "D300", "D212", "D205", "D203", "D200",
+    "D105", "D100", "D101", "D103", "D107", "E712", "E701",
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["D102", "F841"]
+"**/__init__.py" = ["F401"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+
+[tool.mypy]
+# QEC-Atom's configuration (strict), over the packages and the scripts
+python_version = "3.11"
+mypy_path = "src:."
+files = [
+    "src/alg_decoder", "src/decoder_eval", "src/ml_decoder", "scripts", "deploy",
+]
+explicit_package_bases = true
+strict = true
+warn_unused_configs = true
+show_error_codes = true
+pretty = true
+
+# Third-party packages that ship no type stubs or py.typed marker.
+[[tool.mypy.overrides]]
+module = [
+    "tqdm",
+    "matplotlib", "matplotlib.*",  # typed, but optional: absent from some environments
+    "stim", "scipy.*", "cupy", "cupyx", "cupyx.*", "gurobipy", "modal",
+    "yaml",
+    "modal.*", "pandas", "psutil",
+    # QEC-Atom ships a py.typed marker, so this override does not apply to it
+    "qec_atom", "qec_atom.*",
+    # the training code's package, read only by scripts/export_readout_gauge.py
+    "qec_data", "qec_data.*", "omegaconf",
+    # the weight search of scripts/shot_weight; not a dependency of the package
+    "numba", "numba.*",
+]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# the four packages import from this checkout, installed or not
+pythonpath = [".", "src"]
+markers = [
+    "slow: marks tests as slow (deselect with '-m \"not slow\"')",
+    "gpu: needs a CUDA device: every test taking the `cupy` fixture (tests/conftest.py). With cupy installed and no card visible it FAILS (cudaErrorNoDevice; deselect with -m \"not gpu\"); without cupy it skips on a host with no GPU and FAILS on one with a GPU (gpu_gate.require_cupy)",
+]

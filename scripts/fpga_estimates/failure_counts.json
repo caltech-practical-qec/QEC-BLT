@@ -1,0 +1,15 @@
+{
+  "fit_points": {
+    "what": "12-round full shots of the gross-code memory with atom loss whose final answer is wrong, BP first and the ML decoder behind, X and Z together",
+    "source": "the runs of the relay's selection (not in this repository): the first count is the nine-pass vote's (vote_vs_first_pair.json, \"D 1p25e-3\", candidate), the other three the first agreeing pair's, the reading of the same relay that the vote replaced (vote_vs_first_pair_random.json, first_pair.failed at stored rates 0.002, 0.0025 and 0.003); also src/alg_decoder/configs/README.md, the rows of loss_relay_vote_8ms_2026_11",
+    "columns": ["p", "failed", "shots"],
+    "points": [[0.0025, 47, 8000000], [0.004, 27, 200000], [0.005, 95, 80000], [0.006, 93, 16000]]
+  },
+  "paper_eval": {
+    "what": "12-round full shots, BLT-8 (cascade ml5_relay8ms_ml_full_shot_lossy), X and Z pooled",
+    "source": "the paper's evaluation runs (scripts/launch_gross144_lossy_full_shot.sh, tag paper-eval-v1, decoder commit 9aa158aa), the BLT-8 points of the paper's fig:ler-results (a)",
+    "columns": ["p", "failed", "shots"],
+    "points": [[0.001, 18, 2400000000], [0.0014, 53, 800000000], [0.002, 73, 120000000], [0.0025, 91, 30000000],
+               [0.003, 149, 10000000], [0.004, 306, 2000000], [0.005, 667, 600000], [0.006, 1323, 200000]]
+  }
+}

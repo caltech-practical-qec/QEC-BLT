@@ -1,0 +1,171 @@
+# The numbers of the paper's appendix Decoder Performance by Shot
+# Weight (app:shot-weight), each block under the sentences it backs. Made by
+# python -m scripts.shot_weight.text_numbers from the tables of
+# loss_combined/data/ (both memories, combined weights 50 to 109) and
+# loss/data/. The paper's p is twice the study's p: the paper puts every
+# Pauli and loss channel at p/2, the study at p.
+# cap c: the share of shots BPn+ML gets wrong, BP capped at c ms (the reads
+# within c ms keep their accepts, the ML decoder answers every other shot).
+# backs: "The mean rate of a bin rises from 0.34% at combined weight 50 to 0.71% at 105"
+# backs: "Lost atoms make up close to half of the combined weight"
+#   (mean p, the paper's p being twice it; atoms)
+# backs: "at the heaviest, BP capped at 0.50 ms gives 13 times the block error rate of BP capped at 7.97 ms"
+#   (cap0.50/cap7.97)
+# backs: "Alone it fails 4 to 27 times as often as BP8+ML, and more often than BPn+ML at every latency budget"
+#   (MLalone/cap7.97; ML alone against every cap)
+stages: ['LP2of9_c20', 'LP2of9_c40', 'LP2of9_c80', 'LR2of9_c240', 'LR2of9_c480', 'LR2of9_c960', 'LR2of9_c1920', 'LR2of9_c3860', 'R1of9_c3860'] | cascade loss_relay_vote_8ms_2026_11 | ML attn_lp_gross144_final_v1_lossy_mem{basis}_large
+bin  shots     mean p   atoms  ML alone  cap 0.50  cap 0.99  cap 1.98  cap 3.96  cap 7.97  cap0.50/cap7.97  MLalone/cap7.97
+ 50  529232 0.168%   46.2  1.30e-04  3.78e-05  4.16e-05  3.59e-05  3.21e-05  3.40e-05     1.1     3.8
+ 55  544251 0.186%   50.7  3.79e-04  6.61e-05  5.33e-05  4.78e-05  4.41e-05  3.67e-05     1.8    10.3
+ 60  531595 0.203%   55.4  1.00e-03  2.05e-04  1.49e-04  1.20e-04  1.07e-04  9.59e-05     2.1    10.4
+ 65  542743 0.220%   60.0  2.53e-03  4.77e-04  3.13e-04  2.52e-04  2.21e-04  2.10e-04     2.3    12.0
+ 70  107623 0.237%   64.6  6.07e-03  1.11e-03  6.04e-04  4.74e-04  4.00e-04  3.62e-04     3.1    16.7
+ 75  108242 0.254%   69.2  1.31e-02  2.78e-03  1.61e-03  1.02e-03  7.67e-04  6.37e-04     4.4    20.5
+ 80  108305 0.271%   73.8  2.83e-02  6.51e-03  3.08e-03  1.96e-03  1.39e-03  1.17e-03     5.6    24.2
+ 85  108476 0.288%   78.4  5.80e-02  1.71e-02  7.60e-03  4.11e-03  2.85e-03  2.23e-03     7.6    26.0
+ 90  108462 0.305%   82.9  1.08e-01  3.97e-02  1.80e-02  9.06e-03  5.78e-03  3.99e-03     9.9    27.0
+ 95  108775 0.322%   87.5  1.87e-01  8.60e-02  4.10e-02  1.96e-02  1.13e-02  6.91e-03    12.4    27.0
+100  108256 0.340%   92.1  3.00e-01  1.73e-01  9.00e-02  4.45e-02  2.45e-02  1.30e-02    13.3    23.0
+105  105493 0.355%   97.1  4.31e-01  2.99e-01  1.73e-01  9.18e-02  5.05e-02  2.36e-02    12.7    18.3
+
+# backs: "By 0.50 ms BP accepts nearly every shot of the lightest combined weight, but fewer than half of the heaviest, and there the ML decoder fails on half of the shots that BP does not accept"
+# backs: "Up to combined weight 80, at least 95% of the wrong shots of BP8+ML are shots that BP accepted with the wrong answer"
+# backs: "At the heaviest combined weight, by contrast, the failures of the ML decoder on the shots that BP does not accept are almost half of the wrong shots"
+# backs: "nearly all of the light shots, and a third of the heaviest"
+where BP accepts, and what the wrong shots of BP + ML (cap 7.97 ms) are
+ 50 accepted by 0.50 ms  99.8%; ML wrong on   0.7% of the shots BP hands it at cap 0.50 ms | wrong shots 18: BP wrong accepts 18 (100.0%), one pass 1, ML after BP 0 (0.0%) | no read accepts 0.00% | ML sure 99.9%
+ 55 accepted by 0.50 ms  99.7%; ML wrong on   1.4% of the shots BP hands it at cap 0.50 ms | wrong shots 20: BP wrong accepts 19 (95.0%), one pass 1, ML after BP 1 (5.0%) | no read accepts 0.00% | ML sure 99.8%
+ 60 accepted by 0.50 ms  99.5%; ML wrong on   2.4% of the shots BP hands it at cap 0.50 ms | wrong shots 51: BP wrong accepts 49 (96.1%), one pass 2, ML after BP 2 (3.9%) | no read accepts 0.00% | ML sure 99.5%
+ 65 accepted by 0.50 ms  99.0%; ML wrong on   3.5% of the shots BP hands it at cap 0.50 ms | wrong shots 114: BP wrong accepts 112 (98.2%), one pass 4, ML after BP 2 (1.8%) | no read accepts 0.00% | ML sure 98.8%
+ 70 accepted by 0.50 ms  98.2%; ML wrong on   5.3% of the shots BP hands it at cap 0.50 ms | wrong shots 39: BP wrong accepts 38 (97.4%), one pass 2, ML after BP 1 (2.6%) | no read accepts 0.01% | ML sure 97.5%
+ 75 accepted by 0.50 ms  96.6%; ML wrong on   7.0% of the shots BP hands it at cap 0.50 ms | wrong shots 69: BP wrong accepts 67 (97.1%), one pass 1, ML after BP 2 (2.9%) | no read accepts 0.02% | ML sure 95.1%
+ 80 accepted by 0.50 ms  93.7%; ML wrong on   9.4% of the shots BP hands it at cap 0.50 ms | wrong shots 127: BP wrong accepts 123 (96.9%), one pass 14, ML after BP 4 (3.1%) | no read accepts 0.02% | ML sure 90.8%
+ 85 accepted by 0.50 ms  88.8%; ML wrong on  14.5% of the shots BP hands it at cap 0.50 ms | wrong shots 242: BP wrong accepts 214 (88.4%), one pass 13, ML after BP 28 (11.6%) | no read accepts 0.06% | ML sure 83.9%
+ 90 accepted by 0.50 ms  81.5%; ML wrong on  20.9% of the shots BP hands it at cap 0.50 ms | wrong shots 433: BP wrong accepts 392 (90.5%), one pass 43, ML after BP 41 (9.5%) | no read accepts 0.11% | ML sure 74.2%
+ 95 accepted by 0.50 ms  70.5%; ML wrong on  28.8% of the shots BP hands it at cap 0.50 ms | wrong shots 752: BP wrong accepts 614 (81.6%), one pass 109, ML after BP 138 (18.4%) | no read accepts 0.28% | ML sure 61.6%
+100 accepted by 0.50 ms  56.0%; ML wrong on  39.1% of the shots BP hands it at cap 0.50 ms | wrong shots 1410: BP wrong accepts 987 (70.0%), one pass 215, ML after BP 423 (30.0%) | no read accepts 0.70% | ML sure 46.9%
+105 accepted by 0.50 ms  40.8%; ML wrong on  50.4% of the shots BP hands it at cap 0.50 ms | wrong shots 2487: BP wrong accepts 1388 (55.8%), one pass 401, ML after BP 1099 (44.2%) | no read accepts 1.67% | ML sure 32.6%
+
+# backs: "BLT-8 then has 2.4% more wrong shots than BP8+ML at combined weights 70 to 105, which exceeds a conservative paired 95% interval"
+# backs: "At combined weights 50 to 65 the two differ by less than their interval"
+# backs: "on which it errs more often than BP at heavy weights"
+#   (diff +- a paired 95% half-width, wider than McNemar's: the orders differ
+#   only on the shots the ML decoder is sure of, by its wrong answers and the
+#   cascade's wrong accepts there, so 1.96 sqrt(their sum))
+ML + BP + ML against BP + ML, same shots (cap 7.97 ms)
+ 50 BP+ML    18 ML first    15 diff   -3 +-   6.5 | on the sure shots: ML wrong 4, BP wrong accepts 7
+ 55 BP+ML    20 ML first    16 diff   -4 +-   6.8 | on the sure shots: ML wrong 4, BP wrong accepts 8
+ 60 BP+ML    51 ML first    47 diff   -4 +-   8.3 | on the sure shots: ML wrong 7, BP wrong accepts 11
+ 65 BP+ML   114 ML first   107 diff   -7 +-  13.4 | on the sure shots: ML wrong 20, BP wrong accepts 27
+ 70 BP+ML    39 ML first    46 diff   +7 +-   9.0 | on the sure shots: ML wrong 14, BP wrong accepts 7
+ 75 BP+ML    69 ML first    75 diff   +6 +-   9.6 | on the sure shots: ML wrong 15, BP wrong accepts 9
+ 80 BP+ML   127 ML first   133 diff   +6 +-  12.1 | on the sure shots: ML wrong 22, BP wrong accepts 16
+ 85 BP+ML   242 ML first   245 diff   +3 +-  13.4 | on the sure shots: ML wrong 25, BP wrong accepts 22
+ 90 BP+ML   433 ML first   447 diff  +14 +-  18.4 | on the sure shots: ML wrong 51, BP wrong accepts 37
+ 95 BP+ML   752 ML first   781 diff  +29 +-  20.8 | on the sure shots: ML wrong 71, BP wrong accepts 42
+100 BP+ML  1410 ML first  1444 diff  +34 +-  19.4 | on the sure shots: ML wrong 66, BP wrong accepts 32
+105 BP+ML  2487 ML first  2519 diff  +32 +-  17.1 | on the sure shots: ML wrong 54, BP wrong accepts 22
+50-65: BP+ML 203, ML first 185, diff -18 +- 18.4 (-8.9%); on the sure shots ML wrong 35, BP wrong accepts 53
+70-105: BP+ML 5559, ML first 5690, diff +131 +- 44.0 (+2.4%); on the sure shots ML wrong 318, BP wrong accepts 187
+50-105: BP+ML 5762, ML first 5875, diff +113 +- 47.7 (+2.0%); on the sure shots ML wrong 353, BP wrong accepts 240
+
+# backs: "at combined weight 100 the ML-only decoder fails on 29.3% of the half of the shots that lost fewer atoms, and on 30.8% of the other half"
+the halves of a bin by atoms lost (fewer / more): failure rates
+ 50 atoms 42.6 / 50.2: ML alone 1.16e-04 / 1.46e-04 (ratio 1.26); BP+ML 9 / 9 wrong
+ 55 atoms 47.5 / 55.0: ML alone 3.85e-04 / 3.70e-04 (ratio 0.96); BP+ML 12 / 8 wrong
+ 60 atoms 51.4 / 59.6: ML alone 1.08e-03 / 9.15e-04 (ratio 0.85); BP+ML 25 / 26 wrong
+ 65 atoms 56.3 / 64.3: ML alone 2.47e-03 / 2.59e-03 (ratio 1.05); BP+ML 69 / 45 wrong
+ 70 atoms 60.8 / 69.5: ML alone 6.10e-03 / 6.02e-03 (ratio 0.99); BP+ML 26 / 13 wrong
+ 75 atoms 65.0 / 73.7: ML alone 1.28e-02 / 1.34e-02 (ratio 1.05); BP+ML 44 / 25 wrong
+ 80 atoms 69.7 / 78.9: ML alone 2.80e-02 / 2.87e-02 (ratio 1.02); BP+ML 71 / 56 wrong
+ 85 atoms 74.4 / 83.7: ML alone 5.62e-02 / 6.04e-02 (ratio 1.08); BP+ML 132 / 110 wrong
+ 90 atoms 78.6 / 88.1: ML alone 1.06e-01 / 1.11e-01 (ratio 1.05); BP+ML 240 / 193 wrong
+ 95 atoms 83.3 / 93.0: ML alone 1.82e-01 / 1.92e-01 (ratio 1.05); BP+ML 422 / 330 wrong
+100 atoms 87.5 / 97.4: ML alone 2.93e-01 / 3.08e-01 (ratio 1.05); BP+ML 737 / 673 wrong
+105 atoms 92.5 / 102.3: ML alone 4.26e-01 / 4.36e-01 (ratio 1.02); BP+ML 1299 / 1188 wrong
+
+# backs: "the ML-only decoder fails up to 3.2 times as often on the half that lost more atoms"
+the halves of a Pauli-weight bin by atoms lost (fewer / more), loss/data/atoms.json: ML alone
+ 15 to 19 atoms 21.0 / 30.4: wrong 0 of 513269 / 0 of 486731 (0.00e+00 / 0.00e+00, ratio -)
+ 20 to 24 atoms 29.1 / 40.0: wrong 1 of 527464 / 2 of 472536 (1.90e-06 / 4.23e-06, ratio 2.23)
+ 25 to 29 atoms 37.4 / 49.5: wrong 33 of 541272 / 53 of 458728 (6.10e-05 / 1.16e-04, ratio 1.90)
+ 30 to 34 atoms 45.1 / 58.3: wrong 135 of 508428 / 401 of 491572 (2.66e-04 / 8.16e-04, ratio 3.07)
+ 35 to 39 atoms 53.4 / 67.7: wrong 793 of 526177 / 2290 of 473823 (1.51e-03 / 4.83e-03, ratio 3.21)
+ 40 to 44 atoms 61.1 / 76.3: wrong 3514 of 501369 / 11121 of 498631 (7.01e-03 / 2.23e-02, ratio 3.18)
+ 45 to 49 atoms 69.5 / 85.5: wrong 15146 of 521554 / 39909 of 478446 (2.90e-02 / 8.34e-02, ratio 2.87)
+ 50 to 54 atoms 77.3 / 94.1: wrong 9471 of 100946 / 22805 of 99054 (9.38e-02 / 2.30e-01, ratio 2.45)
+ 55 to 59 atoms 85.6 / 103.3: wrong 26117 of 105036 / 44508 of 94964 (2.49e-01 / 4.69e-01, ratio 1.88)
+ 60 to 64 atoms 93.5 / 111.7: wrong 48929 of 102395 / 70305 of 97605 (4.78e-01 / 7.20e-01, ratio 1.51)
+largest ratio 3.21, at weights 35 to 39
+
+# backs: "We find a price of 0.51 +- 0.01 Pauli error mechanisms for the ML-only decoder, 0.44 +- 0.02 for the BP decoder alone, and 0.44 +- 0.02 for BP8+ML"
+the price of a lost atom in Pauli mechanisms, loss/data/atom_cost.json, X+Z
+ml: 0.512 +- 0.007 (bins 25 to 64, 5600000 shots, 295530 failures)
+bp: 0.442 +- 0.016 (bins 30 to 64, 4600000 shots, 25341 failures)
+bp_ml: 0.442 +- 0.016 (bins 30 to 64, 4600000 shots, 21645 failures)
+
+# backs: "we sample at ten physical error rates, from p = 0.18% to 0.75%. Each rate serves one range of five weights between 15 and 64"
+the rate each bin of five Pauli weights is drawn at, loss/data/bins.json (the paper's p twice it)
+ 15 to 19: p 0.0917%, the paper's p 0.183%
+ 20 to 24: p 0.1233%, the paper's p 0.247%
+ 25 to 29: p 0.1549%, the paper's p 0.310%
+ 30 to 34: p 0.1866%, the paper's p 0.373%
+ 35 to 39: p 0.2182%, the paper's p 0.436%
+ 40 to 44: p 0.2498%, the paper's p 0.500%
+ 45 to 49: p 0.2815%, the paper's p 0.563%
+ 50 to 54: p 0.3131%, the paper's p 0.626%
+ 55 to 59: p 0.3447%, the paper's p 0.689%
+ 60 to 64: p 0.3764%, the paper's p 0.753%
+
+# backs: "At the lightest combined weight the five budgets agree within their error bars"
+#   (the figure's error bars: 95% Wilson intervals)
+the latency limits at combined weight 50, 529232 shots
+cap 0.50: wrong 20, 95% interval 2.45e-05 to 5.84e-05
+cap 0.99: wrong 22, 95% interval 2.75e-05 to 6.29e-05
+cap 1.98: wrong 19, 95% interval 2.30e-05 to 5.61e-05
+cap 3.96: wrong 17, 95% interval 2.01e-05 to 5.14e-05
+cap 7.97: wrong 18, 95% interval 2.15e-05 to 5.38e-05
+largest lower end 2.75e-05, smallest upper end 5.14e-05: every two intervals overlap
+
+# backs: "Since the number of lost atoms varies from shot to shot, the shots of one rate spread over several bins, and each bin holds shots of two or three neighboring rates"
+#   (a rate: the p at which a bin of five Pauli weights was drawn,
+#   loss/data/bins.json; a combined bin takes the same rounds from every rate
+#   with a shot in it. Neighboring: the rates with 10% or more of a bin's
+#   shots are consecutive bins of five Pauli weights)
+the shots of a combined bin by the rate they were drawn at, X+Z, loss_combined/data/bin_rates.json
+Pauli weights    15-19   20-24   25-29   30-34   35-39   40-44   45-49   50-54   55-59   60-64
+paper's p       0.183%  0.247%  0.310%  0.373%  0.436%  0.500%  0.563%  0.626%  0.689%  0.753%
+ 50   529232         0    3087  303677  220006    2462       0       0       0       0       0
+ 55   544251         0      50   60242  432301   51528     130       0       0       0       0
+ 60   531595         0       0    3951  259678  261245    6714       7       0       0       0
+ 65   542743         0       0      93   54930  406055   81118     547       0       0       0
+ 70   107623         0       0       1     922   45209   58504    2980       7       0       0
+ 75   108242         0       0       0      29    9850   74965   23051     347       0       0
+ 80   108305         0       0       0       1     851   39230   62791    5407      25       0
+ 85   108476         0       0       0       0      46    8743   69318   29573     795       1
+ 90   108462         0       0       0       0       1     908   33419   65310    8744      80
+ 95   108775         0       0       0       0       0      41    7449   63194   36369    1722
+100   108256         0       0       0       0       0       2     852   28690   65906   12806
+105   105493         0       0       0       0       0       0      43    6621   56977   41852
+ 50 rates with a shot 4, with 10% or more 2 (25-29 30-34, neighboring); top three 57.4% 41.6% 0.6% (99.5%)
+ 55 rates with a shot 5, with 10% or more 2 (25-29 30-34, neighboring); top three 79.4% 11.1% 9.5% (100.0%)
+ 60 rates with a shot 5, with 10% or more 2 (30-34 35-39, neighboring); top three 49.1% 48.8% 1.3% (99.3%)
+ 65 rates with a shot 5, with 10% or more 3 (30-34 35-39 40-44, neighboring); top three 74.8% 14.9% 10.1% (99.9%)
+ 70 rates with a shot 6, with 10% or more 2 (35-39 40-44, neighboring); top three 54.4% 42.0% 2.8% (99.1%)
+ 75 rates with a shot 5, with 10% or more 2 (40-44 45-49, neighboring); top three 69.3% 21.3% 9.1% (99.7%)
+ 80 rates with a shot 6, with 10% or more 2 (40-44 45-49, neighboring); top three 58.0% 36.2% 5.0% (99.2%)
+ 85 rates with a shot 6, with 10% or more 2 (45-49 50-54, neighboring); top three 63.9% 27.3% 8.1% (99.2%)
+ 90 rates with a shot 6, with 10% or more 2 (45-49 50-54, neighboring); top three 60.2% 30.8% 8.1% (99.1%)
+ 95 rates with a shot 5, with 10% or more 2 (50-54 55-59, neighboring); top three 58.1% 33.4% 6.8% (98.4%)
+100 rates with a shot 5, with 10% or more 3 (50-54 55-59 60-64, neighboring); top three 60.9% 26.5% 11.8% (99.2%)
+105 rates with a shot 4, with 10% or more 2 (55-59 60-64, neighboring); top three 54.0% 39.7% 6.3% (100.0%)
+the combined bins in which a rate holds 10% or more of the shots, X+Z
+ 25-29: 50 55
+ 30-34: 50 55 60 65
+ 35-39: 60 65 70
+ 40-44: 65 70 75 80
+ 45-49: 75 80 85 90
+ 50-54: 85 90 95 100
+ 55-59: 95 100 105
+ 60-64: 100 105
+rates with 10% or more of a bin's shots, bins 50 to 105: Z 2 2 2 2 2 2 2 2 2 2 3 2 | X 2 2 2 3 2 2 2 2 2 2 3 2 | X+Z 2 2 2 3 2 2 2 2 2 2 3 2

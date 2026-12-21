@@ -1,0 +1,7 @@
+# Sample the data config's dataset with its seed into <data_root>/<data.path>.
+name: datagen
+# launcher=local: sampling processes, and the least number of dataset shards.
+num_workers: 8
+# launcher=modal: at least ceil(num_shots / shard_shots) shards. The shard count
+# fixes the shots: to resample a dataset, match the shard count in its meta.json.
+shard_shots: 363

@@ -1,0 +1,24 @@
+# A dataset of the paper's evaluation, sampled with job=datagen.
+# Its path ends in the shot count and the seed: change them together.
+code: gross_144_12_12
+shape: full_shot
+params:
+  memory_basis: Z
+  num_rounds: 12
+  circuit_type: onebit
+  tele_period: 4
+noise:
+  p_reset: 0.003
+  p_meas: 0.003
+  p_data_meas: 0.003
+  p_dep_single: 0.003
+  p_dep_two: 0.003
+  p_dep_idle: 0.0003
+  p_loss_idle: 0.0003
+  p_loss_single: 0.003
+  p_loss_two: 0.003
+  loss_two_corr: 0.5
+path: gross_144_12_12/memZ_r12_onebit4_dep_3e-3_loss_3e-3_100k_s2915
+num_shots: 100000
+seed: 2915
+lookback_blocks: 1

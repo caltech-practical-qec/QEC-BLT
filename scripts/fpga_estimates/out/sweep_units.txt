@@ -1,0 +1,31 @@
+== body window, no correlation patch factors
+ladders 4,464: 1,008 of data atoms (two or more rungs), 3,456 of ancilla atoms (one rung)
+rungs a ladder: [(1, 3456), (8, 1008)]; longest 8
+loss mechanisms under exclusions 32,400, link variables 6,048; most on one data-atom ladder 25, on one ancilla ladder 5
+members of one exclusion: [(0, 1152), (1, 144), (2, 5328), (3, 1440), (5, 3456)]
+-- shared leave-one-out sums
+   compare-select units by rule: hop 6,048, to_rung 0, link 0, exclusion 57,168, twin 0, dummy 0, location 0, pair 0
+   tables by rule: hop 6,048, to_rung 5,184, link 12,096, exclusion 31,104, twin 58,452, dummy 0, location 0
+   own logic for every ladder: 63,216 compare-select units (63,216 on the ladders, 0 in the patch factors) and 112,884 tables
+   largest data-atom ladder: 38 units, 78 tables; largest ancilla ladder: 9 units, 15 tables
+-- direct leave-one-out sums
+   compare-select units by rule: hop 6,048, to_rung 0, link 0, exclusion 79,344, twin 0, dummy 0, location 0, pair 0
+   tables by rule: hop 6,048, to_rung 5,184, link 12,096, exclusion 31,104, twin 58,452, dummy 0, location 0
+   own logic for every ladder: 85,392 compare-select units (85,392 on the ladders, 0 in the patch factors) and 112,884 tables
+   largest data-atom ladder: 40 units, 78 tables; largest ancilla ladder: 15 units, 15 tables
+== body window, with correlation patch factors (the tuned decoder)
+ladders 4,464: 1,008 of data atoms (two or more rungs), 3,456 of ancilla atoms (one rung)
+rungs a ladder: [(1, 3456), (9, 144), (27, 864)]; longest 27
+loss mechanisms under exclusions 32,400, link variables 6,048; most on one data-atom ladder 25, on one ancilla ladder 5
+members of one exclusion: [(0, 9504), (1, 15120), (5, 3456)]
+correlation patch factors 21,600: 20,736 join a data-atom and an ancilla ladder, 864 two data-atom ladders, 0 two ancilla ladders
+-- shared leave-one-out sums
+   compare-select units by rule: hop 44,208, to_rung 14,976, link 0, exclusion 48,384, twin 0, dummy 0, location 56,160, pair 259,200
+   tables by rule: hop 1,008, to_rung 144, link 12,096, exclusion 30,240, twin 58,452, dummy 0, location 17,280
+   own logic for every ladder: 422,928 compare-select units (163,728 on the ladders, 259,200 in the patch factors) and 119,220 tables
+   largest data-atom ladder: 68 units, 86 tables; largest ancilla ladder: 31 units, 15 tables
+-- direct leave-one-out sums
+   compare-select units by rule: hop 44,208, to_rung 14,976, link 0, exclusion 69,120, twin 0, dummy 0, location 120,096, pair 259,200
+   tables by rule: hop 1,008, to_rung 144, link 12,096, exclusion 30,240, twin 58,452, dummy 0, location 17,280
+   own logic for every ladder: 507,600 compare-select units (248,400 on the ladders, 259,200 in the patch factors) and 119,220 tables
+   largest data-atom ladder: 68 units, 86 tables; largest ancilla ladder: 57 units, 15 tables

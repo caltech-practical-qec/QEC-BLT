@@ -1,0 +1,87 @@
+The identity order's sub-layers (arm D) on the test's 12-round shots:
+24 consecutive slices of the detectors. Round 13 is the final data
+readout; type 0 is the X checks, type 1 the Z checks.
+
+X memory (the same detectors at stored p 0.002, 0.0025, 0.003): 1,728 detectors, 24 sub-layers of 72
+round  type 0  type 1
+    1      72       0
+    2      72      72
+    3      72      72
+    4      72      72
+    5      72      72
+    6      72      72
+    7      72      72
+    8      72      72
+    9      72      72
+   10      72      72
+   11      72      72
+   12      72      72
+   13      72       0
+sub-layer  detectors     round  type
+        0  0-71              1  0
+        1  72-143            2  0
+        2  144-215           2  1
+        3  216-287           3  0
+        4  288-359           3  1
+        5  360-431           4  0
+        6  432-503           4  1
+        7  504-575           5  0
+        8  576-647           5  1
+        9  648-719           6  0
+       10  720-791           6  1
+       11  792-863           7  0
+       12  864-935           7  1
+       13  936-1007          8  0
+       14  1008-1079         8  1
+       15  1080-1151         9  0
+       16  1152-1223         9  1
+       17  1224-1295        10  0
+       18  1296-1367        10  1
+       19  1368-1439        11  0
+       20  1440-1511        11  1
+       21  1512-1583        12  0
+       22  1584-1655        12  1
+       23  1656-1727        13  0
+every sub-layer holds the detectors of one round and one check type: yes
+
+Z memory (the same detectors at stored p 0.002, 0.0025, 0.003): 1,728 detectors, 24 sub-layers of 72
+round  type 0  type 1
+    1       0      72
+    2      72      72
+    3      72      72
+    4      72      72
+    5      72      72
+    6      72      72
+    7      72      72
+    8      72      72
+    9      72      72
+   10      72      72
+   11      72      72
+   12      72      72
+   13       0      72
+sub-layer  detectors     round  type
+        0  0-71              1  1
+        1  72-143            2  0
+        2  144-215           2  1
+        3  216-287           3  0
+        4  288-359           3  1
+        5  360-431           4  0
+        6  432-503           4  1
+        7  504-575           5  0
+        8  576-647           5  1
+        9  648-719           6  0
+       10  720-791           6  1
+       11  792-863           7  0
+       12  864-935           7  1
+       13  936-1007          8  0
+       14  1008-1079         8  1
+       15  1080-1151         9  0
+       16  1152-1223         9  1
+       17  1224-1295        10  0
+       18  1296-1367        10  1
+       19  1368-1439        11  0
+       20  1440-1511        11  1
+       21  1512-1583        12  0
+       22  1584-1655        12  1
+       23  1656-1727        13  1
+every sub-layer holds the detectors of one round and one check type: yes

@@ -1,0 +1,406 @@
+{
+ "census": {
+  "Z": {
+   "locations": 28872,
+   "determined_readouts": 216,
+   "determined_by_kind": {
+    "X check round 1": [
+     0,
+     72
+    ],
+    "Z check round 1": [
+     72,
+     72
+    ],
+    "X check round 2": [
+     0,
+     72
+    ],
+    "Z check round 2": [
+     72,
+     72
+    ],
+    "X check round 3": [
+     0,
+     72
+    ],
+    "Z check round 3": [
+     72,
+     72
+    ],
+    "Z check round 4": [
+     0,
+     72
+    ],
+    "X check round 4": [
+     0,
+     72
+    ],
+    "X check round 5": [
+     0,
+     72
+    ],
+    "Z check round 5": [
+     0,
+     72
+    ],
+    "X check round 6": [
+     0,
+     72
+    ],
+    "Z check round 6": [
+     0,
+     72
+    ],
+    "X check round 7": [
+     0,
+     72
+    ],
+    "Z check round 7": [
+     0,
+     72
+    ],
+    "Z check round 8": [
+     0,
+     72
+    ],
+    "X check round 8": [
+     0,
+     72
+    ],
+    "X check round 9": [
+     0,
+     72
+    ],
+    "Z check round 9": [
+     0,
+     72
+    ],
+    "X check round 10": [
+     0,
+     72
+    ],
+    "Z check round 10": [
+     0,
+     72
+    ],
+    "X check round 11": [
+     0,
+     72
+    ],
+    "Z check round 11": [
+     0,
+     72
+    ],
+    "Z check round 12": [
+     0,
+     72
+    ],
+    "X check round 12": [
+     0,
+     72
+    ],
+    "teleport data round 4": [
+     0,
+     144
+    ],
+    "teleport data round 8": [
+     0,
+     144
+    ],
+    "teleport data round 12": [
+     0,
+     144
+    ],
+    "final data round 13": [
+     0,
+     144
+    ]
+   },
+   "locations_at_determined_readouts": 1512,
+   "locations_with_extra": 1512,
+   "locations_with_extra_not_determined": 0,
+   "determined_without_extra": 0,
+   "largest_extra_alone": 1,
+   "pairs": 416490804,
+   "pairs_twice_lost": 349488,
+   "pairs_twice_lost_not_one_check": 0,
+   "pairs_with_extra_beyond": 349488,
+   "pairs_with_extra_beyond_not_twice_lost": 0,
+   "pairs_twice_lost_without_extra_beyond": 0,
+   "pairs_below_singles": 0
+  },
+  "X": {
+   "locations": 28872,
+   "determined_readouts": 864,
+   "determined_by_kind": {
+    "X check round 1": [
+     72,
+     72
+    ],
+    "Z check round 1": [
+     0,
+     72
+    ],
+    "X check round 2": [
+     72,
+     72
+    ],
+    "Z check round 2": [
+     0,
+     72
+    ],
+    "X check round 3": [
+     72,
+     72
+    ],
+    "Z check round 3": [
+     0,
+     72
+    ],
+    "Z check round 4": [
+     0,
+     72
+    ],
+    "X check round 4": [
+     72,
+     72
+    ],
+    "X check round 5": [
+     72,
+     72
+    ],
+    "Z check round 5": [
+     0,
+     72
+    ],
+    "X check round 6": [
+     72,
+     72
+    ],
+    "Z check round 6": [
+     0,
+     72
+    ],
+    "X check round 7": [
+     72,
+     72
+    ],
+    "Z check round 7": [
+     0,
+     72
+    ],
+    "Z check round 8": [
+     0,
+     72
+    ],
+    "X check round 8": [
+     72,
+     72
+    ],
+    "X check round 9": [
+     72,
+     72
+    ],
+    "Z check round 9": [
+     0,
+     72
+    ],
+    "X check round 10": [
+     72,
+     72
+    ],
+    "Z check round 10": [
+     0,
+     72
+    ],
+    "X check round 11": [
+     72,
+     72
+    ],
+    "Z check round 11": [
+     0,
+     72
+    ],
+    "Z check round 12": [
+     0,
+     72
+    ],
+    "X check round 12": [
+     72,
+     72
+    ],
+    "teleport data round 4": [
+     0,
+     144
+    ],
+    "teleport data round 8": [
+     0,
+     144
+    ],
+    "teleport data round 12": [
+     0,
+     144
+    ],
+    "final data round 13": [
+     0,
+     144
+    ]
+   },
+   "locations_at_determined_readouts": 6912,
+   "locations_with_extra": 6912,
+   "locations_with_extra_not_determined": 0,
+   "determined_without_extra": 0,
+   "largest_extra_alone": 1,
+   "pairs": 416490804,
+   "pairs_twice_lost": 55944,
+   "pairs_twice_lost_not_one_check": 0,
+   "pairs_with_extra_beyond": 55944,
+   "pairs_with_extra_beyond_not_twice_lost": 0,
+   "pairs_twice_lost_without_extra_beyond": 0,
+   "pairs_below_singles": 0
+  }
+ },
+ "shots": {
+  "tag": "fig3",
+  "rows": [
+   {
+    "basis": "Z",
+    "per": 0.002,
+    "paper_p": 0.004,
+    "shots": 1833250,
+    "extra": 8429530,
+    "determined": 5505689,
+    "twice_lost": 2923511,
+    "share": 0.9999608519098929,
+    "shots_both_kinds_exceed_extra": 0,
+    "shots_both_kinds_equal_extra": 1832921
+   },
+   {
+    "basis": "Z",
+    "per": 0.0025,
+    "paper_p": 0.005,
+    "shots": 275000,
+    "extra": 1701842,
+    "determined": 1029587,
+    "twice_lost": 672122,
+    "share": 0.9999218493843729,
+    "shots_both_kinds_exceed_extra": 0,
+    "shots_both_kinds_equal_extra": 274868
+   },
+   {
+    "basis": "Z",
+    "per": 0.003,
+    "paper_p": 0.006,
+    "shots": 34750,
+    "extra": 277255,
+    "determined": 156717,
+    "twice_lost": 120519,
+    "share": 0.9999314710284756,
+    "shots_both_kinds_exceed_extra": 0,
+    "shots_both_kinds_equal_extra": 34731
+   },
+   {
+    "basis": "Z",
+    "per": 0.0035,
+    "paper_p": 0.007,
+    "shots": 6750,
+    "extra": 66643,
+    "determined": 35123,
+    "twice_lost": 31509,
+    "share": 0.9998349414041985,
+    "shots_both_kinds_exceed_extra": 0,
+    "shots_both_kinds_equal_extra": 6739
+   },
+   {
+    "basis": "Z",
+    "per": 0.004,
+    "paper_p": 0.008,
+    "shots": 2500,
+    "extra": 29741,
+    "determined": 15025,
+    "twice_lost": 14709,
+    "share": 0.9997646346793988,
+    "shots_both_kinds_exceed_extra": 0,
+    "shots_both_kinds_equal_extra": 2493
+   },
+   {
+    "basis": "X",
+    "per": 0.002,
+    "paper_p": 0.004,
+    "shots": 994000,
+    "extra": 15544264,
+    "determined": 15335784,
+    "twice_lost": 208270,
+    "share": 0.9999864901934244,
+    "shots_both_kinds_exceed_extra": 0,
+    "shots_both_kinds_equal_extra": 993793
+   },
+   {
+    "basis": "X",
+    "per": 0.0025,
+    "paper_p": 0.005,
+    "shots": 160000,
+    "extra": 3132085,
+    "determined": 3079945,
+    "twice_lost": 52071,
+    "share": 0.9999779699465372,
+    "shots_both_kinds_exceed_extra": 0,
+    "shots_both_kinds_equal_extra": 159933
+   },
+   {
+    "basis": "X",
+    "per": 0.003,
+    "paper_p": 0.006,
+    "shots": 33000,
+    "extra": 775325,
+    "determined": 759939,
+    "twice_lost": 15349,
+    "share": 0.9999522780769354,
+    "shots_both_kinds_exceed_extra": 0,
+    "shots_both_kinds_equal_extra": 32964
+   },
+   {
+    "basis": "X",
+    "per": 0.0035,
+    "paper_p": 0.007,
+    "shots": 5750,
+    "extra": 157556,
+    "determined": 153931,
+    "twice_lost": 3617,
+    "share": 0.999949224402752,
+    "shots_both_kinds_exceed_extra": 0,
+    "shots_both_kinds_equal_extra": 5743
+   },
+   {
+    "basis": "X",
+    "per": 0.004,
+    "paper_p": 0.008,
+    "shots": 2000,
+    "extra": 62984,
+    "determined": 61347,
+    "twice_lost": 1631,
+    "share": 0.9999047377111647,
+    "shots_both_kinds_exceed_extra": 0,
+    "shots_both_kinds_equal_extra": 1994
+   }
+  ],
+  "pooled": {
+   "Z": {
+    "extra": 10505011,
+    "both_kinds": 10504511,
+    "share": 0.9999524036671642
+   },
+   "X": {
+    "extra": 19672214,
+    "both_kinds": 19671884,
+    "share": 0.9999832250706504
+   },
+   "both": {
+    "extra": 30177225,
+    "both_kinds": 30176395,
+    "share": 0.9999724958143102
+   }
+  }
+ }
+}

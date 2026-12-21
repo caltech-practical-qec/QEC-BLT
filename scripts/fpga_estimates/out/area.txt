@@ -1,0 +1,21 @@
+== prices: 68.69 LUTs an edge; 24 to 45 a compare-select unit; 6 a table; device 8,460,288 LUTs
+logic for every edge: 1,117,136 edges, 36.4 times the reference design's; 76.73 million LUTs, 9.07 devices
+shared check logic: 47,331 edges, 3.25 million LUTs
+== shared leave-one-out sums: own sweep logic for every ladder
+without patch factors: 63,216 units, 112,884 tables: 2.19 million to 3.52 million LUTs, 0.68 to 1.08 times the shared check logic
+with patch factors: 422,928 units, 119,220 tables: 10.87 million to 19.75 million LUTs, 3.34 to 6.07 times the shared check logic
+== shared leave-one-out sums: engines shared by groups
+data: 42 groups of 24, 9 engines each, 378 engines; an engine has 68 units and at most 110 table copies (mean 83.1; sets of constants of one step in a group: at most 2); it reads 25 6-bit words; selectors 0.89 million LUTs
+ancilla: 144 groups of 24, 7 engines each, 1008 engines; an engine has 31 units and at most 15 table copies (mean 15.0; sets of constants of one step in a group: at most 1); it reads 5 6-bit words; selectors 0.50 million LUTs
+patch factor pool: 64 patch factors at once, 768 units
+engines and pool: 57,720 units, 46,530 table copies: 1.66 million to 2.88 million LUTs; their selectors 1.39 million
+one pass: shared check logic 3.25 million + engines 1.66 million to 2.88 million + selectors 1.39 million = 6.30 million to 7.51 million LUTs: 74.5% to 88.8% of the device
+== direct leave-one-out sums: own sweep logic for every ladder
+without patch factors: 85,392 units, 112,884 tables: 2.73 million to 4.52 million LUTs, 0.84 to 1.39 times the shared check logic
+with patch factors: 507,600 units, 119,220 tables: 12.90 million to 23.56 million LUTs, 3.97 to 7.25 times the shared check logic
+== direct leave-one-out sums: engines shared by groups
+data: 42 groups of 24, 9 engines each, 378 engines; an engine has 68 units and at most 110 table copies (mean 83.1; sets of constants of one step in a group: at most 2); it reads 25 6-bit words; selectors 0.89 million LUTs
+ancilla: 144 groups of 24, 7 engines each, 1008 engines; an engine has 57 units and at most 15 table copies (mean 15.0; sets of constants of one step in a group: at most 1); it reads 5 6-bit words; selectors 0.50 million LUTs
+patch factor pool: 64 patch factors at once, 768 units
+engines and pool: 83,928 units, 46,530 table copies: 2.29 million to 4.06 million LUTs; their selectors 1.39 million
+one pass: shared check logic 3.25 million + engines 2.29 million to 4.06 million + selectors 1.39 million = 6.93 million to 8.69 million LUTs: 81.9% to 102.7% of the device

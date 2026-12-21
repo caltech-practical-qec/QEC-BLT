@@ -1,0 +1,14 @@
+# Full shots: ML alone, written as ML with margin 5.0 then ML accepting every
+# shot, so it shares its first entry with the ml5 cascades (job.reuse).
+shape: full_shot
+entries:
+  - _target_: deploy.build.ml_stage
+    config: attn_lp_gross144_final_v1_lossy_mem${data.params.memory_basis}_large
+    batch_size: 512
+    accept_margin: 5.0
+    name: ml_first
+  - _target_: deploy.build.ml_stage
+    config: attn_lp_gross144_final_v1_lossy_mem${data.params.memory_basis}_large
+    batch_size: 512
+    accept_margin: null
+    name: ml_final

@@ -1,0 +1,19 @@
+# Full shots: ML with margin 5.0, then the 4 ms nine-pass vote relay, then
+# ML accepting every shot.
+shape: full_shot
+entries:
+  - _target_: deploy.build.ml_stage
+    config: attn_lp_gross144_final_v1_lossy_mem${data.params.memory_basis}_large
+    batch_size: 512
+    accept_margin: 5.0
+    name: ml_first
+  - _target_: deploy.build.alg_stages
+    config: loss_relay_vote_4ms_2026_11
+    stages: all
+    batch_size: 256
+    late_from: 5
+  - _target_: deploy.build.ml_stage
+    config: attn_lp_gross144_final_v1_lossy_mem${data.params.memory_basis}_large
+    batch_size: 512
+    accept_margin: null
+    name: ml_final

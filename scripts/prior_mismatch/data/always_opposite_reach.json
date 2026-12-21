@@ -1,0 +1,49 @@
+{
+ "tag": "fig3",
+ "rows": [
+  {
+   "basis": "Z",
+   "per": 0.002,
+   "paper_p": 0.004,
+   "blocks": [
+    "block_00000.npz",
+    "block_00001.npz",
+    "block_00002.npz",
+    "block_00003.npz",
+    "block_00004.npz",
+    "block_00005.npz",
+    "block_00006.npz",
+    "block_00007.npz"
+   ],
+   "shots": 2000,
+   "failed_checks": 0,
+   "lost_final_data_readout": 1709,
+   "reachable_erase_determined": 0,
+   "reachable_always_opposite": 1596,
+   "share_erase_determined": 0.0,
+   "share_always_opposite": 0.798
+  },
+  {
+   "basis": "Z",
+   "per": 0.004,
+   "paper_p": 0.008,
+   "blocks": [
+    "block_00000.npz",
+    "block_00001.npz",
+    "block_00002.npz",
+    "block_00003.npz",
+    "block_00004.npz",
+    "block_00005.npz",
+    "block_00006.npz",
+    "block_00007.npz"
+   ],
+   "shots": 2000,
+   "failed_checks": 0,
+   "lost_final_data_readout": 1966,
+   "reachable_erase_determined": 7,
+   "reachable_always_opposite": 1919,
+   "share_erase_determined": 0.0035,
+   "share_always_opposite": 0.9595
+  }
+ ]
+}

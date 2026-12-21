@@ -1,0 +1,162 @@
+{
+  "decoder": {
+    "stages": [
+      {
+        "kind": "gpu_bp",
+        "name": "j1_t1",
+        "label": "J1_T1",
+        "note": "",
+        "knobs": {
+          "iters": 20,
+          "k": 112,
+          "algorithm": "hybrid",
+          "hybrid_sp_iters": 5,
+          "alpha_max": 0.95,
+          "alpha_tau": 4.0,
+          "offset": 0.0,
+          "latch_every": 0,
+          "check_order": 0,
+          "remove_frozen": true,
+          "cost_veto": null,
+          "pauli_jitter": 0.0,
+          "jitter_seed": null,
+          "soft_merge": null,
+          "ladder_every": 1,
+          "prior_scale": 1.0
+        }
+      },
+      {
+        "kind": "gpu_bp",
+        "name": "j2_t1",
+        "label": "J2_T1",
+        "note": "",
+        "knobs": {
+          "iters": 40,
+          "k": 112,
+          "algorithm": "hybrid",
+          "hybrid_sp_iters": 5,
+          "alpha_max": 0.95,
+          "alpha_tau": 4.0,
+          "offset": 0.0,
+          "latch_every": 0,
+          "check_order": 0,
+          "remove_frozen": true,
+          "cost_veto": null,
+          "pauli_jitter": 0.1,
+          "jitter_seed": 20261001,
+          "soft_merge": null,
+          "ladder_every": 1,
+          "prior_scale": 1.0
+        }
+      },
+      {
+        "kind": "gpu_relay",
+        "name": "j6_t2",
+        "label": "J6_T2",
+        "note": "",
+        "knobs": {
+          "k": 16,
+          "num_sets": 40,
+          "quorum": 3,
+          "gamma_center": 0.5,
+          "gamma_width": 0.9,
+          "leg_max_iter": 60,
+          "gamma0": 0.1,
+          "gamma0_iters": 120,
+          "alpha": 1.0,
+          "alpha_const": true,
+          "latch_every": 0,
+          "remove_frozen": true,
+          "check_order": 0,
+          "reshuffle": 0,
+          "seed": 12345,
+          "consensus": 3,
+          "pass_check_perm": true,
+          "pass_gamma_center": 0.45,
+          "soft_merge": null,
+          "ladder_every": 1,
+          "prior_scale": 1.0
+        }
+      },
+      {
+        "kind": "cpu_prior_relay",
+        "name": "j11_t3b",
+        "label": "J11_T3B",
+        "note": "",
+        "knobs": {
+          "priors": [1.0, 0.8, 1.2],
+          "runs": 20,
+          "iters": 30,
+          "alpha_max": 0.9,
+          "tau": 5.0,
+          "consensus": 3,
+          "ladder_every": 1,
+          "loss_damping": 1.0
+        }
+      },
+      {
+        "kind": "cpu_single_sweep",
+        "name": "j12_t3d",
+        "label": "J12_T3D",
+        "note": "",
+        "knobs": {
+          "variants": [
+            ["gc1", 0.8, 1000, 0.3, 0.99],
+            ["gc2", 0.6, 1000, 0.1, 0.9],
+            ["gc3", 0.7, 500, 0.2, 0.99],
+            ["gc5", 0.6, 200, 0.1, 0.8],
+            ["gc6", 1.2, 500, 0.3, 0.9],
+            ["gc7", 1.1, 1000, 0.2, 0.9],
+            ["gc8", 1.5, 1000, 0.2, 0.9],
+            ["gc9", 0.5, 200, 0.2, 0.9],
+            ["gc10", 1.1, 500, 0.3, 0.8],
+            ["gc11", 1.3, 500, 0.0, 0.99],
+            ["gc12", 0.5, 1000, 0.1, 0.8],
+            ["gc13", 0.5, 1000, 0.3, 0.95]
+          ],
+          "n_seeds": 1,
+          "tau": 5.0,
+          "consensus": 3,
+          "ladder_every": 1,
+          "loss_damping": 1.0
+        }
+      }
+    ],
+    "blend_alpha": 1.0,
+    "loss_model": {
+      "correlation_patches": true
+    }
+  },
+  "execution": {
+    "devices": "all",
+    "resident": "all",
+    "stages": {
+      "j1_t1": {
+        "chunk_size": 512,
+        "chunk_scale": 1,
+        "stops": null,
+        "stop_piece": null,
+        "graph_segment": 0,
+        "exit_every": 0
+      },
+      "j2_t1": {
+        "chunk_size": 512,
+        "chunk_scale": 1,
+        "stops": null,
+        "stop_piece": null,
+        "graph_segment": 0,
+        "exit_every": 0
+      },
+      "j6_t2": {
+        "batch_size": 512,
+        "chunk_size": 512
+      },
+      "j11_t3b": {
+        "threads": 8
+      },
+      "j12_t3d": {
+        "threads": 8
+      }
+    }
+  }
+}

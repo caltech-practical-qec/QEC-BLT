@@ -1,0 +1,326 @@
+{
+ "table": "ler_vs_per.json",
+ "rows": [
+  {
+   "arm": "A",
+   "per": 0.002,
+   "paper_p": 0.004,
+   "memories": {
+    "Z": {
+     "shots": 1833250,
+     "failures": 242,
+     "exact_failures": 223,
+     "only_arm": 155,
+     "only_exact": 136
+    },
+    "X": {
+     "shots": 994000,
+     "failures": 226,
+     "exact_failures": 212,
+     "only_arm": 131,
+     "only_exact": 117
+    }
+   },
+   "rate": 0.00017968509269170182,
+   "exact_rate": 0.00016746078544086008,
+   "ratio": 1.0729980288738037,
+   "ratio_lo": 0.9677676406733468,
+   "ratio_hi": 1.1900258073461283
+  },
+  {
+   "arm": "A",
+   "per": 0.0025,
+   "paper_p": 0.005,
+   "memories": {
+    "Z": {
+     "shots": 275000,
+     "failures": 260,
+     "exact_failures": 245,
+     "only_arm": 159,
+     "only_exact": 144
+    },
+    "X": {
+     "shots": 160000,
+     "failures": 195,
+     "exact_failures": 216,
+     "only_arm": 114,
+     "only_exact": 135
+    }
+   },
+   "rate": 0.0010821022727272728,
+   "exact_rate": 0.0011204545454545456,
+   "ratio": 0.9657707910750506,
+   "ratio_lo": 0.8704497380935403,
+   "ratio_hi": 1.0731710693720966
+  },
+  {
+   "arm": "A",
+   "per": 0.003,
+   "paper_p": 0.006,
+   "memories": {
+    "Z": {
+     "shots": 34750,
+     "failures": 215,
+     "exact_failures": 223,
+     "only_arm": 110,
+     "only_exact": 118
+    },
+    "X": {
+     "shots": 33000,
+     "failures": 223,
+     "exact_failures": 241,
+     "only_arm": 136,
+     "only_exact": 154
+    }
+   },
+   "rate": 0.006472313058643994,
+   "exact_rate": 0.006860148245040332,
+   "ratio": 0.9434654802574084,
+   "ratio_lo": 0.85494322764713,
+   "ratio_hi": 1.0435104821467516
+  },
+  {
+   "arm": "A",
+   "per": 0.0035,
+   "paper_p": 0.007,
+   "memories": {
+    "Z": {
+     "shots": 6750,
+     "failures": 262,
+     "exact_failures": 255,
+     "only_arm": 107,
+     "only_exact": 100
+    },
+    "X": {
+     "shots": 5750,
+     "failures": 255,
+     "exact_failures": 257,
+     "only_arm": 99,
+     "only_exact": 101
+    }
+   },
+   "rate": 0.04158132045088567,
+   "exact_rate": 0.04123671497584541,
+   "ratio": 1.0083567635114026,
+   "ratio_lo": 0.9332793213810474,
+   "ratio_hi": 1.0888673859566698
+  },
+  {
+   "arm": "A",
+   "per": 0.004,
+   "paper_p": 0.008,
+   "memories": {
+    "Z": {
+     "shots": 2500,
+     "failures": 479,
+     "exact_failures": 464,
+     "only_arm": 140,
+     "only_exact": 125
+    },
+    "X": {
+     "shots": 2000,
+     "failures": 403,
+     "exact_failures": 392,
+     "only_arm": 126,
+     "only_exact": 115
+    }
+   },
+   "rate": 0.19655,
+   "exact_rate": 0.1908,
+   "ratio": 1.0301362683438156,
+   "ratio_lo": 0.978571405844823,
+   "ratio_hi": 1.0836139659714337
+  },
+  {
+   "arm": "B",
+   "per": 0.002,
+   "paper_p": 0.004,
+   "memories": {
+    "Z": {
+     "shots": 1833250,
+     "failures": 211,
+     "exact_failures": 223,
+     "only_arm": 76,
+     "only_exact": 88
+    },
+    "X": {
+     "shots": 994000,
+     "failures": 230,
+     "exact_failures": 212,
+     "only_arm": 97,
+     "only_exact": 79
+    }
+   },
+   "rate": 0.00017324223535677448,
+   "exact_rate": 0.00016746078544086008,
+   "ratio": 1.0345242015955798,
+   "ratio_lo": 0.9482864755938812,
+   "ratio_hi": 1.1289128406349354
+  },
+  {
+   "arm": "B",
+   "per": 0.0025,
+   "paper_p": 0.005,
+   "memories": {
+    "Z": {
+     "shots": 275000,
+     "failures": 236,
+     "exact_failures": 245,
+     "only_arm": 84,
+     "only_exact": 93
+    },
+    "X": {
+     "shots": 160000,
+     "failures": 229,
+     "exact_failures": 216,
+     "only_arm": 102,
+     "only_exact": 89
+    }
+   },
+   "rate": 0.001144715909090909,
+   "exact_rate": 0.0011204545454545456,
+   "ratio": 1.021653144016227,
+   "ratio_lo": 0.9376758217289078,
+   "ratio_hi": 1.1127740799298969
+  },
+  {
+   "arm": "B",
+   "per": 0.003,
+   "paper_p": 0.006,
+   "memories": {
+    "Z": {
+     "shots": 34750,
+     "failures": 220,
+     "exact_failures": 223,
+     "only_arm": 78,
+     "only_exact": 81
+    },
+    "X": {
+     "shots": 33000,
+     "failures": 245,
+     "exact_failures": 241,
+     "only_arm": 96,
+     "only_exact": 92
+    }
+   },
+   "rate": 0.006877588838020493,
+   "exact_rate": 0.006860148245040332,
+   "ratio": 1.0025423055533487,
+   "ratio_lo": 0.9265329808841212,
+   "ratio_hi": 1.0847252853879596
+  },
+  {
+   "arm": "B",
+   "per": 0.0035,
+   "paper_p": 0.007,
+   "memories": {
+    "Z": {
+     "shots": 6750,
+     "failures": 247,
+     "exact_failures": 255,
+     "only_arm": 77,
+     "only_exact": 85
+    },
+    "X": {
+     "shots": 5750,
+     "failures": 263,
+     "exact_failures": 257,
+     "only_arm": 84,
+     "only_exact": 78
+    }
+   },
+   "rate": 0.041165861513687604,
+   "exact_rate": 0.04123671497584541,
+   "ratio": 0.9982817869415808,
+   "ratio_lo": 0.9316173075071069,
+   "ratio_hi": 1.0692678650385758
+  },
+  {
+   "arm": "B",
+   "per": 0.004,
+   "paper_p": 0.008,
+   "memories": {
+    "Z": {
+     "shots": 2500,
+     "failures": 445,
+     "exact_failures": 464,
+     "only_arm": 84,
+     "only_exact": 103
+    },
+    "X": {
+     "shots": 2000,
+     "failures": 394,
+     "exact_failures": 392,
+     "only_arm": 79,
+     "only_exact": 77
+    }
+   },
+   "rate": 0.1875,
+   "exact_rate": 0.1908,
+   "ratio": 0.9827044025157233,
+   "ratio_lo": 0.9415458724767944,
+   "ratio_hi": 1.0263382914128278
+  }
+ ],
+ "highest_interval_top": 1.1900258073461283,
+ "over_rates": [
+  {
+   "arm": "A",
+   "pers": [
+    0.002,
+    0.0025,
+    0.003,
+    0.0035,
+    0.004
+   ],
+   "memories": {
+    "Z": {
+     "shots": 2152250,
+     "failures": 1458,
+     "exact_failures": 1410,
+     "only_arm": 671,
+     "only_exact": 623
+    },
+    "X": {
+     "shots": 1194750,
+     "failures": 1302,
+     "exact_failures": 1318,
+     "only_arm": 606,
+     "only_exact": 622
+    }
+   },
+   "ratio": 1.0109514738643335,
+   "ratio_lo": 0.9758469274181635,
+   "ratio_hi": 1.048263712890452
+  },
+  {
+   "arm": "B",
+   "pers": [
+    0.002,
+    0.0025,
+    0.003,
+    0.0035,
+    0.004
+   ],
+   "memories": {
+    "Z": {
+     "shots": 2152250,
+     "failures": 1359,
+     "exact_failures": 1410,
+     "only_arm": 399,
+     "only_exact": 450
+    },
+    "X": {
+     "shots": 1194750,
+     "failures": 1361,
+     "exact_failures": 1318,
+     "only_arm": 458,
+     "only_exact": 415
+    }
+   },
+   "ratio": 0.9982274884576889,
+   "ratio_lo": 0.9689325034793839,
+   "ratio_hi": 1.028897316205902
+  }
+ ]
+}

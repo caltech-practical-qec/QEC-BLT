@@ -1,0 +1,100 @@
+# BLT-4 with its BP decoder wholly in fixed point at 5 bits: the cascade of
+# deploy/conf/cascade/ml5_relay4ms_ml_full_shot_lossy.yaml with each of the 8 stages
+# of `loss_relay_vote_4ms_2026_11` replaced by its fixed-point twin, in the format of
+# ml5_relay1ms_fixed5_ml_full_shot_lossy.yaml beside it. The ML entries are the shipped
+# cascade's, so job.reuse can take the pre-filter from a finished run of that cascade
+# that deploy/reuse.py lets lend.
+# Batch widths as the shipped cascade: 256, then 32 from stage index 5.
+# Run with "hydra.searchpath=[file://<repo>/scripts/bp_quantization/conf]".
+shape: full_shot
+entries:
+  - _target_: deploy.build.ml_stage
+    config: attn_lp_gross144_final_v1_lossy_mem${data.params.memory_basis}_large
+    batch_size: 512
+    accept_margin: 5.0
+    name: ml_first
+  - _target_: scripts.bp_quantization.paper_eval.fixed_alg_stage
+    config: loss_relay_vote_4ms_2026_11
+    stage: LP2of9_c20
+    batch_size: 256
+    bits: 5
+    step: 0.75
+    sweep_bits: 6
+    sweep_step: 0.5
+    sweep_table: -1
+    strength_step: 0.0625
+  - _target_: scripts.bp_quantization.paper_eval.fixed_alg_stage
+    config: loss_relay_vote_4ms_2026_11
+    stage: LP2of9_c40
+    batch_size: 256
+    bits: 5
+    step: 0.75
+    sweep_bits: 6
+    sweep_step: 0.5
+    sweep_table: -1
+    strength_step: 0.0625
+  - _target_: scripts.bp_quantization.paper_eval.fixed_alg_stage
+    config: loss_relay_vote_4ms_2026_11
+    stage: LP2of9_c80
+    batch_size: 256
+    bits: 5
+    step: 0.75
+    sweep_bits: 6
+    sweep_step: 0.5
+    sweep_table: -1
+    strength_step: 0.0625
+  - _target_: scripts.bp_quantization.paper_eval.fixed_alg_stage
+    config: loss_relay_vote_4ms_2026_11
+    stage: LR2of9_c240
+    batch_size: 256
+    bits: 5
+    step: 0.75
+    sweep_bits: 6
+    sweep_step: 0.5
+    sweep_table: -1
+    strength_step: 0.0625
+  - _target_: scripts.bp_quantization.paper_eval.fixed_alg_stage
+    config: loss_relay_vote_4ms_2026_11
+    stage: LR2of9_c480
+    batch_size: 256
+    bits: 5
+    step: 0.75
+    sweep_bits: 6
+    sweep_step: 0.5
+    sweep_table: -1
+    strength_step: 0.0625
+  - _target_: scripts.bp_quantization.paper_eval.fixed_alg_stage
+    config: loss_relay_vote_4ms_2026_11
+    stage: LR2of9_c960
+    batch_size: 32
+    bits: 5
+    step: 0.75
+    sweep_bits: 6
+    sweep_step: 0.5
+    sweep_table: -1
+    strength_step: 0.0625
+  - _target_: scripts.bp_quantization.paper_eval.fixed_alg_stage
+    config: loss_relay_vote_4ms_2026_11
+    stage: LR2of9_c1920
+    batch_size: 32
+    bits: 5
+    step: 0.75
+    sweep_bits: 6
+    sweep_step: 0.5
+    sweep_table: -1
+    strength_step: 0.0625
+  - _target_: scripts.bp_quantization.paper_eval.fixed_alg_stage
+    config: loss_relay_vote_4ms_2026_11
+    stage: R1of9_c1920
+    batch_size: 32
+    bits: 5
+    step: 0.75
+    sweep_bits: 6
+    sweep_step: 0.5
+    sweep_table: -1
+    strength_step: 0.0625
+  - _target_: deploy.build.ml_stage
+    config: attn_lp_gross144_final_v1_lossy_mem${data.params.memory_basis}_large
+    batch_size: 512
+    accept_margin: null
+    name: ml_final

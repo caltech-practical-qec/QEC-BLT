@@ -1,0 +1,10 @@
+# Decode at batch size 1 with no read-ahead; summarize the decoders' seconds.
+name: latency
+num_eval: 64
+warmup_streams: 4
+prefetch: 0
+# Rounds an id may wait in a cascade buffer before it launches partial; null waits.
+patience: 4.0
+progress: true
+# No resource sampling: nvidia-smi calls disturb batch-1 timings.
+profile: false

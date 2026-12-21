@@ -1,0 +1,3 @@
+# Rank 0 in this process, or one subprocess per listed GPU (CUDA_VISIBLE_DEVICES).
+name: local
+gpus: null
