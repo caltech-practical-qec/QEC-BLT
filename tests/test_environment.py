@@ -14,7 +14,7 @@ import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
 SUBMODULE = ROOT / "QEC-Atom"
-PINNED_COMMIT = "369d62a3d1a6a9385647e72290b632615a59db3b"
+PINNED_COMMIT = "31dabcfae12be8d264a3b74a69ed75e4c0d4011d"
 N_ELEMENTS = 8
 
 
